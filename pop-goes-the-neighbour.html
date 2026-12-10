@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pop Goes the Neighbour — Two-Part Telemovie | Lantern Court</title>
+<meta name="description" content="Pop Goes the Neighbour is a two-part Australian black-comedy telemovie (2 × 60 min) in development by Lantern Court. A harbourside apartment block spends five years trying to remove one resident." />
+<meta property="og:title" content="Pop Goes the Neighbour — Two-Part Telemovie by Lantern Court" />
+<meta property="og:description" content="One flat. One board. One vote. A two-part black-comedy telemovie told from opposite sides of the door. In development by Lantern Court." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://lanterncourt.au/pop-goes-the-neighbour" />
+<meta property="og:image" content="https://lanterncourt.au/assets/images/pgtn/merindah.jpg" />
+<link rel="canonical" href="https://lanterncourt.au/pop-goes-the-neighbour" />
+<meta property="og:url" content="https://lanterncourt.au/pop-goes-the-neighbour" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0d12'/%3E%3Cpath d='M16 5 L24 11 L24 22 L16 27 L8 22 L8 11 Z' fill='none' stroke='%23c98f4a' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23c98f4a'/%3E%3C/svg%3E" />
+<style>
+  :root{
+    --ink:#0b0d12;--ink-2:#10131c;--panel:#141824;
+    --ember:#c98f4a;--ember-dim:#8a6638;
+    --bone:#e8e4dc;--bone-dim:#8d8a82;
+    --line:rgba(201,143,74,.2);--line-soft:rgba(232,228,220,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--bone);font-family:'Archivo',sans-serif;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;
+    opacity:.035;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  ::selection{background:var(--ember);color:var(--ink)}
+  a{color:inherit}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:500}
+  .eyebrow{font-family:'Archivo',sans-serif;font-size:.7rem;font-weight:600;
+    letter-spacing:.34em;text-transform:uppercase;color:var(--ember);display:block}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:1.25rem clamp(1.4rem,5vw,4.5rem);
+    background:linear-gradient(to bottom,rgba(11,13,18,.97),rgba(11,13,18,0));
+    transition:background .4s,padding .4s;border-bottom:1px solid transparent}
+  nav.scrolled{background:rgba(11,13,18,.98);padding:.8rem clamp(1.4rem,5vw,4.5rem);
+    border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .brand svg{height:32px;width:auto;display:block}
+  .brand .name{font-family:'Fraunces',serif;font-size:1.2rem;letter-spacing:.04em;color:var(--bone)}
+  .brand .name b{color:var(--ember);font-weight:500}
+  .nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+  .nav-links a{text-decoration:none;color:var(--bone-dim);font-size:.76rem;
+    letter-spacing:.13em;text-transform:uppercase;transition:color .25s}
+  .nav-links a:hover,.nav-links a.active{color:var(--ember)}
+  .nav-links a.cta-link{color:var(--ember);border:1px solid var(--line);
+    padding:.5rem .95rem;border-radius:2px;transition:background .25s,color .25s}
+  .nav-links a.cta-link:hover{background:var(--ember);color:var(--ink)}
+  .nav-toggle{display:none;background:none;border:none;color:var(--ember);font-size:1.4rem;cursor:pointer}
+  @media(max-width:820px){
+    .nav-links{display:none;position:absolute;top:100%;right:0;left:0;
+      flex-direction:column;background:var(--ink-2);padding:1.2rem;gap:1.1rem;
+      border-bottom:1px solid var(--line)}
+    .nav-links.open{display:flex}
+    .nav-toggle{display:block}}
+
+  /* HERO */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;
+    padding:10rem clamp(1.4rem,6vw,5rem) 6rem;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg::before{content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(ellipse 55% 65% at 85% 35%,rgba(201,143,74,.13),transparent 70%),
+      radial-gradient(ellipse 60% 50% at 5% 90%,rgba(20,24,36,.95),transparent)}
+  .hero-bg::after{content:"";position:absolute;inset:0;opacity:.45;
+    background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),
+      linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(ellipse 70% 70% at 75% 40%,#000,transparent 75%);
+    mask-image:radial-gradient(ellipse 70% 70% at 75% 40%,#000,transparent 75%)}
+  .hero-inner{position:relative;z-index:2;max-width:900px}
+  .hero-inner>*{opacity:0;animation:rise 1.05s cubic-bezier(.2,.7,.2,1) forwards;
+    transform:translateY(28px)}
+  .hero-inner>*:nth-child(1){animation-delay:.1s}
+  .hero-inner>*:nth-child(2){animation-delay:.28s}
+  .hero-inner>*:nth-child(3){animation-delay:.46s}
+  .hero-inner>*:nth-child(4){animation-delay:.64s}
+  .hero-inner>*:nth-child(5){animation-delay:.8s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .hero-pills{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .pill{font-family:'Archivo',sans-serif;font-size:.62rem;letter-spacing:.2em;
+    text-transform:uppercase;padding:.3rem .75rem;border:1px solid var(--line);
+    color:var(--ember);border-radius:2px}
+  .pill.filled{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .hero h1{font-size:clamp(5rem,14vw,12rem);line-height:.88;letter-spacing:-.02em;
+    color:var(--bone);margin-bottom:.5rem}
+  .hero h1 em{font-style:italic;color:var(--ember)}
+  .hero-series{font-family:'Archivo',sans-serif;font-size:.72rem;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--bone-dim);margin-bottom:1.6rem}
+  .hero-sub{max-width:600px;font-size:1.05rem;line-height:1.8;color:var(--bone-dim);margin-bottom:2rem}
+  .hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;cursor:pointer;
+    font-family:'Archivo',sans-serif;font-weight:600;font-size:.76rem;
+    letter-spacing:.16em;text-transform:uppercase;padding:.95rem 1.7rem;
+    border-radius:2px;transition:background .25s,transform .15s,color .25s;
+    border:1px solid var(--ember)}
+  .btn-solid{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .btn-solid:hover{background:var(--bone);border-color:var(--bone)}
+  .btn-ghost{background:transparent;color:var(--ember)}
+  .btn-ghost:hover{background:rgba(201,143,74,.1)}
+  .btn:active{transform:scale(.97)}
+
+  /* MAIN */
+  main{max-width:1100px;margin:0 auto;padding:6rem clamp(1.4rem,6vw,5rem)}
+  .divider{width:100%;height:1px;
+    background:linear-gradient(to right,var(--ember),transparent);
+    margin:4rem 0;opacity:.3}
+  section.block{margin-bottom:5rem}
+  .sec-label{font-family:'Archivo',sans-serif;font-size:.62rem;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--ember);margin-bottom:.8rem;
+    display:flex;align-items:center;gap:.75rem}
+  .sec-label::before{content:'';width:20px;height:1px;background:var(--ember)}
+  h2.sec-title{font-family:'Fraunces',serif;font-size:clamp(2rem,4vw,3rem);
+    color:var(--bone);line-height:1.05;margin-bottom:1.4rem}
+  h2.sec-title em{font-style:italic;color:var(--ember)}
+
+  /* LOGLINE BAND */
+  .logline-band{margin-bottom:3rem;padding:2.4rem 2.8rem;
+    background:linear-gradient(135deg,var(--panel),var(--ink-2));
+    border:1px solid var(--line);border-left:3px solid var(--ember);
+    border-radius:3px}
+  @media(max-width:680px){.logline-band{padding:1.8rem 1.6rem}}
+  .logline-text{font-family:'Fraunces',serif;font-style:italic;font-weight:400;
+    font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.5;color:var(--bone);
+    max-width:880px}
+
+  /* SPECS */
+  .specs{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;
+    background:var(--line-soft);border:1px solid var(--line-soft);margin-bottom:5rem}
+  @media(max-width:700px){.specs{grid-template-columns:repeat(2,1fr)}}
+  .spec{background:var(--ink);padding:1.6rem 1.2rem;text-align:center}
+  .spec .val{font-family:'Fraunces',serif;font-size:1.6rem;color:var(--ember);line-height:1}
+  .spec .lbl{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--bone-dim);margin-top:.4rem}
+
+  /* TWO COL */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+  @media(max-width:860px){.two-col{grid-template-columns:1fr;gap:2.5rem}}
+  .two-col p{font-size:1rem;line-height:1.85;color:var(--bone-dim);margin-bottom:1rem}
+  .two-col p strong{color:var(--bone);font-weight:500}
+
+  /* EPISODE GRID */
+  .ep-grid{display:grid;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+  .ep-row{background:var(--ink);display:grid;grid-template-columns:64px 1fr auto;
+    align-items:start;padding:1.6rem;gap:1.5rem;
+    transition:background .25s,border-left .25s;
+    border-left:3px solid transparent}
+  .ep-row:hover{background:var(--ink-2);border-left-color:var(--ember)}
+  .ep-num{font-family:'Fraunces',serif;font-size:2rem;color:var(--ember);
+    line-height:1;opacity:.6}
+  .ep-title{font-family:'Fraunces',serif;font-size:1.25rem;color:var(--bone);margin-bottom:.4rem}
+  .ep-desc{font-size:.88rem;line-height:1.65;color:var(--bone-dim)}
+  .ep-runtime{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--bone-dim);white-space:nowrap;padding-top:.3rem}
+
+  /* TONAL REFS */
+  .ref-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  @media(max-width:680px){.ref-grid{grid-template-columns:1fr}}
+  .ref-card{background:var(--ink-2);border:1px solid var(--line-soft);
+    border-radius:3px;padding:1.6rem;transition:border-color .3s}
+  .ref-card:hover{border-color:var(--line)}
+  .ref-card .show{font-family:'Fraunces',serif;font-size:1.2rem;color:var(--bone);margin-bottom:.4rem}
+  .ref-card .ref-meta{font-family:'Archivo',sans-serif;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);margin-bottom:.7rem;opacity:.9}
+  .ref-card .why{font-size:.85rem;line-height:1.65;color:var(--bone-dim)}
+  .industry-context{margin-top:3rem;padding:1.6rem 2rem;background:var(--ink-2);border-left:3px solid var(--ember);border-radius:3px;font-size:.88rem;line-height:1.7;color:var(--bone-dim)}
+  .industry-context strong{color:var(--ember);font-weight:600}
+
+  /* POC BAND */
+  .poc-band{background:linear-gradient(135deg,var(--panel),var(--ink-2));
+    border:1px solid var(--line);border-left:3px solid var(--ember);
+    padding:2.5rem 3rem;margin:4rem 0;display:grid;
+    grid-template-columns:1fr auto;gap:2rem;align-items:center}
+  @media(max-width:680px){.poc-band{grid-template-columns:1fr;gap:1.5rem}}
+  .poc-band h3{font-family:'Fraunces',serif;font-size:1.8rem;color:var(--bone);margin-bottom:.6rem}
+  .poc-band p{font-size:.95rem;line-height:1.75;color:var(--bone-dim)}
+
+  /* PITCH PACKAGE */
+  .pitch-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:680px){.pitch-grid{grid-template-columns:1fr}}
+  .pitch-item{background:var(--ink-2);border:1px solid var(--line-soft);
+    padding:1.6rem;display:flex;align-items:flex-start;gap:1rem;
+    border-radius:3px;transition:border-color .3s}
+  .pitch-item:hover{border-color:var(--line)}
+  .pitch-icon{width:36px;height:36px;flex-shrink:0;color:var(--ember)}
+  .pitch-item h4{font-family:'Fraunces',serif;font-size:1.05rem;color:var(--bone);margin-bottom:.3rem}
+  .pitch-item p{font-size:.85rem;line-height:1.6;color:var(--bone-dim)}
+
+  /* COMPANY DETAILS */
+  .company-block{background:var(--ink-2);border:1px solid var(--line-soft);
+    padding:2rem 2.5rem}
+  .company-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 3rem;flex-wrap:wrap}
+  @media(max-width:680px){.company-grid{grid-template-columns:1fr 1fr}}
+  .company-field .k{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--ember);margin-bottom:.3rem}
+  .company-field .v{color:var(--bone)}
+  .company-field a{color:var(--bone);text-decoration:none}
+
+  /* REVEAL */
+  .reveal{opacity:0;transform:translateY(28px);
+    transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    .reveal,.hero-inner>*{opacity:1!important;transform:none!important;animation:none!important}}
+
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);padding:2.8rem clamp(1.4rem,6vw,5rem)}
+  .foot-wrap{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;
+    align-items:center;flex-wrap:wrap;gap:1.2rem}
+  .foot-links{display:flex;gap:1.6rem;list-style:none}
+  .foot-links a{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--bone-dim);text-decoration:none;transition:color .25s}
+  .foot-links a:hover{color:var(--ember)}
+  .foot-legal{width:100%;text-align:center;font-size:.68rem;color:var(--bone-dim);
+    letter-spacing:.06em;margin-top:1.6rem;padding-top:1.6rem;
+    border-top:1px solid var(--line-soft)}
+  /* PGTN overrides */
+  .look-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+  .look-grid figure{margin:0;display:flex;flex-direction:column;gap:.8rem}
+  .look-grid .wide{grid-column:span 2}
+  .look-grid img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border:1px solid var(--line-soft);border-radius:3px}
+  .look-grid .wide img{aspect-ratio:auto;height:100%;min-height:0}
+  .look-grid .frame{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:3px}
+  .look-grid .wide .frame{aspect-ratio:auto;height:clamp(220px,32vw,360px)}
+  .look-grid .frame img{position:absolute;inset:0;height:100%;aspect-ratio:auto;border:none}
+  @media(min-width:761px){.look-grid .frame{height:clamp(220px,32vw,360px);aspect-ratio:auto}}
+  .look-grid figcaption .t{font-family:'Fraunces',serif;font-size:1.15rem;color:var(--bone);display:block;margin-bottom:.25rem}
+  .look-grid figcaption .d{font-size:.85rem;line-height:1.6;color:var(--bone-dim)}
+  .look-note{margin-top:1.4rem;font-size:.75rem;color:var(--bone-dim);opacity:.8}
+  @media(max-width:760px){.look-grid{grid-template-columns:1fr}.look-grid .wide{grid-column:auto}.look-grid .frame,.look-grid .wide .frame{height:auto;aspect-ratio:16/10}}
+  .hero h1{font-size:clamp(3.4rem,9vw,8rem);line-height:.92;margin-bottom:0}
+  .hero-series{margin-top:1.8rem;line-height:1.7}
+  .hero-bg .dots{position:absolute;right:-4%;top:12%;width:46%;height:76%;opacity:.16;
+    background-image:radial-gradient(circle,var(--ember) 2.2px,transparent 2.6px);background-size:18px 18px;
+    -webkit-mask-image:radial-gradient(ellipse 60% 60% at 60% 50%,#000,transparent 72%);
+    mask-image:radial-gradient(ellipse 60% 60% at 60% 50%,#000,transparent 72%)}
+  .ep-runtime{min-width:52px;text-align:right}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TVSeries",
+  "name": "Pop Goes the Neighbour",
+  "description": "A two-part Australian black-comedy telemovie. A harbourside company-title apartment block spends five years trying to remove one resident, a lawyer turned pop artist who is certain they are coming for her. Part One is the building's story; Part Two replays the same five years from inside her flat.",
+  "creator": {"@type": "Organization", "name": "Lantern Court"},
+  "numberOfEpisodes": 2,
+  "numberOfSeasons": 1,
+  "episodeLength": "PT60M",
+  "genre": ["Drama", "Comedy", "Psychological Drama"],
+  "countryOfOrigin": "AU",
+  "inLanguage": "en-AU",
+  "productionCompany": {"@type": "Organization", "name": "Lantern Court", "url": "https://lanterncourt.au"}
+}
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="brand" href="index.html" aria-label="Lantern Court home">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3 L33 11 L33 29 L20 37 L7 29 L7 11 Z" stroke="#c98f4a" stroke-width="1.6"/>
+      <path d="M20 12 L26 16 L26 24 L20 28 L14 24 L14 16 Z" stroke="#e8e4dc" stroke-width="1.1" opacity=".6"/>
+      <circle cx="20" cy="20" r="3.4" fill="#c98f4a"/>
+    </svg>
+    <span class="name">Lantern <b>Court</b></span>
+  </a>
+    <ul class="nav-links" id="navlinks">
+    <li><a href="studio.html">Studio</a></li>
+    <li><a href="index.html#slate">Slate</a></li>
+    <li><a href="index.html#team">Team</a></li>
+    <li><a href="previous-works.html">Previous Works</a></li>
+    <li><a href="investors.html">Investors</a></li>
+    <li><a href="index.html#contact" class="cta-link">Get in Touch</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><div class="dots"></div></div>
+  <div class="hero-inner">
+    <div class="hero-pills">
+      <span class="pill filled">In Development</span>
+      <span class="pill">Two-Part Telemovie</span>
+      <span class="pill">2 &times; 60 min</span>
+      <span class="pill">Black Comedy</span>
+    </div>
+    <h1>Pop Goes the <em>Neighbour</em></h1>
+    <p class="hero-series">An Australian Two-Part Telemovie &middot; 2 &times; 60 min &middot; Lantern Court</p>
+    <p class="hero-sub">A harbourside apartment block spends five years and a small fortune trying to remove one resident. The resident is certain they are coming for her. Two nights, the same five years, told from opposite sides of the door.</p>
+    <div class="hero-actions">
+      <a href="#synopsis" class="btn btn-solid">Read the Story</a>
+      <a href="index.html#contact" class="btn btn-ghost">Broadcaster Enquiry &rarr;</a>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main>
+
+  <!-- LOGLINE -->
+  <section class="block logline-band reveal" id="logline">
+    <p class="sec-label">Logline</p>
+    <p class="logline-text">When a brilliant ex-lawyer moves into her mother's harbour-view flat to become a pop artist, her neighbours see a nightmare and she sees a conspiracy. The only thing everyone agrees on is that one of them has to go.</p>
+  </section>
+
+  <!-- AUDIENCE + FORMAT -->
+  <section class="block">
+    <div class="pitch-grid reveal" style="margin-bottom:2.5rem">
+      <div class="pitch-item">
+        <svg class="pitch-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="18" cy="14" r="6"/><path d="M6 30c0-6.6 5.4-12 12-12s12 5.4 12 12"/>
+        </svg>
+        <div>
+          <h4>Target Audience</h4>
+          <p><strong>ANZ primary:</strong> adults 30&ndash;64 who live in, own or dread a strata building, and who made unreliable-narrator true-ish drama an event on free-to-air and streaming.<br/><br/><strong>Global:</strong> the company-title hook travels. Sydney, Melbourne, New York co-ops and London leaseholds all have a board, a vote and a neighbour.</p>
+        </div>
+      </div>
+      <div class="pitch-item">
+        <svg class="pitch-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="4" y="9" width="28" height="18" rx="1"/><path d="M4 14h28"/><circle cx="11" cy="11.5" r=".6"/><circle cx="14" cy="11.5" r=".6"/>
+        </svg>
+        <div>
+          <h4>Format &amp; Delivery</h4>
+          <p><strong>Format:</strong> two-part telemovie, 2 &times; 60 min (approx. 2 &times; 47 min commercial, 2 &times; 58 min SVOD).<br/><strong>Scheduling:</strong> event telemovie across two consecutive nights, or an SVOD two-parter.<br/><strong>Structure:</strong> cold open plus four acts per part, built to land commercial breaks or play straight through.<br/><strong>Footprint:</strong> one hero studio set, a small principal cast and a courtroom.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <div class="specs reveal">
+    <div class="spec"><div class="val">2</div><div class="lbl">Parts</div></div>
+    <div class="spec"><div class="val">60</div><div class="lbl">Min per Part</div></div>
+    <div class="spec"><div class="val">5</div><div class="lbl">Years of Feud</div></div>
+    <div class="spec"><div class="val">1</div><div class="lbl">Building</div></div>
+    <div class="spec"><div class="val">28</div><div class="lbl">Days to Leave</div></div>
+  </div>
+
+  <!-- SYNOPSIS -->
+  <section class="block" id="synopsis">
+    <div class="two-col reveal">
+      <div>
+        <p class="sec-label">The Story</p>
+        <h2 class="sec-title">One flat. One board. One <em>vote</em>.</h2>
+        <p><strong>Imogen Ashby</strong> left a top-tier law firm after a burnout nobody discusses. Now she screenprints Warhol-style grids in day-glo nobody asked for, from her late father's flat on the fifth floor of <strong>the Merindah</strong>, a 1950s block on the harbour.</p>
+        <p>The building is charmed for about a week. Then come the Factory nights: beatniks in berets, C-list YouTubers filming collabs and influencers with a ring light, propping the security door open with a shoe at midnight. Then the paint on the balcony below, the car in the wash bay, the notes under doors, the camera on the corridor.</p>
+        <p>In a company-title building you don't own your flat. You own shares, and the board can vote to take them.</p>
+      </div>
+      <div>
+        <p class="sec-label">The Shape</p>
+        <h2 class="sec-title">Two nights. Opposite sides of the <em>door</em>.</h2>
+        <p><strong>Part One, &ldquo;The Neighbour&rdquo;</strong> is the building's case. Imogen is watched through the peephole, and a comedy of manners curdles into a siege that ends in a unanimous vote.</p>
+        <p><strong>Part Two, &ldquo;The Tenant&rdquo;</strong> turns the camera around. The same five years from inside Unit 5B, where the noises, the cameras and the whispering in the lift look very different. Imogen is no saint, but she is frightened, isolated and, on a few points, right.</p>
+        <p>Both parts are framed by the Supreme Court hearing that decides who stays. A chorus of two young constables, filming pieces to camera for a training video on &ldquo;repeat locations&rdquo;, keeps the tally.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PARTS -->
+  <section class="block">
+    <p class="sec-label reveal">Structure</p>
+    <h2 class="sec-title reveal">Two parts. Five years. One <em>building</em>.</h2>
+    <div class="ep-grid reveal">
+      <div class="ep-row">
+        <div class="ep-num">01</div>
+        <div>
+          <div class="ep-title">The Neighbour</div>
+          <div class="ep-desc"><strong>The residents' story.</strong> Shot like surveillance: locked-off, long lens, through doors and phone screens. The arrival, the music, the paint and the hallways give way to a summer-holiday confrontation on the landing, an arrest, an acquittal and a letters campaign that reaches every regulator in the state. The board finds the clause it needs. The final image: drinks in the chair's garden, and on the fifth floor one window still lit.</div>
+        </div>
+        <div class="ep-runtime">60 min</div>
+      </div>
+      <div class="ep-row">
+        <div class="ep-num">02</div>
+        <div>
+          <div class="ep-title">The Tenant</div>
+          <div class="ep-desc"><strong>Imogen's story.</strong> Shot like a confession: handheld, close, inside 5B, her pop palette bleeding into every frame. The burnout, the first anonymous note, the letters her mother hid, a night in the cells, the dish on the roof she is sure is pointed at her window. One real irregularity buried among fifty false ones. The judgment, the 28 days, and one last canvas left hanging in the corridor, facing the lift.</div>
+        </div>
+        <div class="ep-runtime">60 min</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- THE LOOK -->
+  <section class="block" id="look">
+    <p class="sec-label reveal">The Look</p>
+    <h2 class="sec-title reveal">Surveillance, then <em>confession</em>.</h2>
+    <p class="reveal" style="max-width:780px;color:var(--bone-dim);font-size:1rem;line-height:1.8;margin-bottom:2.5rem">
+      Part One watches through doors, peepholes and phone screens in mid-century cream, harbour blue and garden green. Part Two moves inside 5B, handheld and close, as Imogen&rsquo;s day-glo palette bleeds into every frame.
+    </p>
+    <div class="look-grid reveal">
+      <figure class="wide">
+        <div class="frame"><img src="assets/images/pgtn/merindah.jpg" alt="A 1950s cream-brick apartment block above a terraced garden and harbour, one fifth-floor window lit pink" loading="lazy" /></div>
+        <figcaption><span class="t">The Merindah</span><span class="d">The building is a character, and one window never goes dark.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="assets/images/pgtn/justice-kell.jpg" alt="A New South Wales Supreme Court judge in black robes looking up sceptically from her notes at the bench, a woman's back in the witness box in the foreground" loading="lazy" style="object-position:44% 50%" /></div>
+        <figcaption><span class="t">Justice Kell</span><span class="d">The still point of Part Two.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="assets/images/pgtn/factory-night.jpg" alt="Fisheye peephole view of a corridor party: a bongo player, a YouTuber with a gimbal, an influencer with a ring light" loading="lazy" /></div>
+        <figcaption><span class="t">Factory nights</span><span class="d">Seen through the peephole.</span></figcaption>
+      </figure>
+      <figure class="wide">
+        <div class="frame"><img src="assets/images/pgtn/imogen.jpg" alt="A woman with a black bob pulling a squeegee across a silkscreen, pop-art grids on the walls, the harbour at night beyond" loading="lazy" /></div>
+        <figcaption><span class="t">Imogen, 3:12am</span><span class="d">Inside 5B, the first good night in a year.</span></figcaption>
+      </figure>
+      <figure class="wide">
+        <div class="frame"><img src="assets/images/pgtn/tuck-fenwick.jpg" alt="Two young police constables standing deadpan in an apartment corridor, a cage lift behind them" loading="lazy" /></div>
+        <figcaption><span class="t">Tuck &amp; Fenwick</span><span class="d">The chorus, keeping the tally.</span></figcaption>
+      </figure>
+      <figure style="justify-content:center;padding:2rem;background:linear-gradient(150deg,var(--panel),var(--ink-2));border:1px solid var(--line-soft);border-radius:3px">
+        <span class="t" style="font-family:'Fraunces',serif;font-style:italic;font-size:1.9rem;line-height:1.15;color:var(--bone)">Funny until it <em style="color:var(--ember)">isn&rsquo;t</em>.</span>
+      </figure>
+    </div>
+    <p class="look-note">Mood references only, AI-generated. Not production stills.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- TONE -->
+  <section class="block">
+    <p class="sec-label reveal">Tone &amp; Comparables</p>
+    <h2 class="sec-title reveal">Funny until it <em>isn't</em>.</h2>
+    <p class="reveal" style="max-width:780px;color:var(--bone-dim);font-size:1rem;line-height:1.8;margin-bottom:2.5rem">
+      Comic in the small things: a 2am ballad on repeat, notes taped to doors in three colours of marker. Frightening in the big ones. The laughs stop arriving about two-thirds of the way through Part One, and the question of who the villain is never quite settles.
+    </p>
+
+    <div class="ref-grid reveal">
+      <div class="ref-card">
+        <div class="show">The Dropout</div>
+        <div class="ref-meta">Hulu &middot; 2022 &middot; Limited series</div>
+        <div class="why">A charismatic, self-mythologising lead the audience can't stop watching, even as the damage mounts.</div>
+      </div>
+      <div class="ref-card">
+        <div class="show">Rear Window</div>
+        <div class="ref-meta">Paramount &middot; 1954 &middot; Feature</div>
+        <div class="why">The voyeur's courtyard becomes the voyeur's corridor. Everyone in the Merindah is watching someone.</div>
+      </div>
+      <div class="ref-card">
+        <div class="show">The Newsreader</div>
+        <div class="ref-meta">ABC &middot; 2021&ndash; &middot; AACTA Best Drama Series</div>
+        <div class="why">Australian texture and restraint: a period-tinged world, played straight, that lets the absurdity speak for itself.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POC BAND -->
+  <div class="poc-band reveal">
+    <div>
+      <h3>The Merindah is a <em>character</em>.</h3>
+      <p>A five-storey 1950s block with a curved stair, a cage lift, one corridor per floor and a terraced garden to the water. Interiors build as a single studio set (corridor, lift, 5B and the balcony below), with period riverfront blocks in Brisbane's New Farm and Hamilton doubling for the harbour.</p>
+    </div>
+    <a href="index.html#contact" class="btn btn-solid" style="white-space:nowrap">Enquire &rarr;</a>
+  </div>
+
+  <!-- PITCH PACKAGE -->
+  <section class="block">
+    <p class="sec-label reveal">Pitch Package</p>
+    <h2 class="sec-title reveal">What's <em>available</em>.</h2>
+    <div class="pitch-grid reveal">
+      <div class="pitch-item">
+        <svg class="pitch-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M8 4h14l8 8v20H8z"/><path d="M22 4v8h8"/>
+          <line x1="12" y1="16" x2="24" y2="16"/><line x1="12" y1="21" x2="24" y2="21"/><line x1="12" y1="26" x2="18" y2="26"/>
+        </svg>
+        <div>
+          <h4>Development Document</h4>
+          <p>Concept, tone, character breakdowns and full two-part outline.</p>
+        </div>
+      </div>
+      <div class="pitch-item">
+        <svg class="pitch-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M7 4h22v28H7z"/><line x1="12" y1="12" x2="24" y2="12"/>
+          <line x1="12" y1="17" x2="24" y2="17"/><line x1="12" y1="22" x2="18" y2="22"/>
+        </svg>
+        <div>
+          <h4>Part One Scene Breakdown</h4>
+          <p>Scene-by-scene breakdown of <em>The Neighbour</em>, including the pieces-to-camera chorus, available on request.</p>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:2rem;font-size:.9rem;color:var(--bone-dim)">
+      To request any of the above, <a href="index.html#contact" style="color:var(--ember);text-decoration:none">contact us directly</a>.
+    </p>
+    <p style="margin-top:1rem;font-size:.78rem;color:var(--bone-dim);opacity:.8">All characters, places and events in <em>Pop Goes the Neighbour</em> are fictional.</p>
+  </section>
+
+  <!-- COMPANY DETAILS -->
+  <section class="block reveal">
+    <div class="company-block">
+      <p class="sec-label" style="margin-bottom:1.4rem">Production Company</p>
+      <div class="company-grid">
+        <div class="company-field">
+          <div class="k">Company</div>
+          <div class="v">Lantern Court</div>
+        </div>
+        <div class="company-field">
+          <div class="k">Location</div>
+          <div class="v">Brisbane, Queensland, Australia</div>
+        </div>
+        <div class="company-field">
+          <div class="k">Producer</div>
+          <div class="v">Adrian Alback</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-wrap">
+    <a class="brand" href="index.html" aria-label="Lantern Court">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 3 L33 11 L33 29 L20 37 L7 29 L7 11 Z" stroke="#c98f4a" stroke-width="1.6"/>
+        <path d="M20 12 L26 16 L26 24 L20 28 L14 24 L14 16 Z" stroke="#e8e4dc" stroke-width="1.1" opacity=".6"/>
+        <circle cx="20" cy="20" r="3.4" fill="#c98f4a"/>
+      </svg>
+      <span class="name">Lantern <b>Court</b></span>
+    </a>
+        <ul class="foot-links">
+      <li><a href="studio.html">Studio</a></li>
+      <li><a href="index.html#slate">Slate</a></li>
+      <li><a href="previous-works.html">Previous Works</a></li>
+      <li><a href="investors.html">Investors</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+  <div class="foot-legal">
+    &copy; MMXXVI Lantern Court &middot; Television &amp; Film Production &middot; Brisbane, Queensland, Australia &middot; All rights reserved.
+  </div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40));
+  document.querySelectorAll('#navlinks a').forEach(a=>
+    a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+  const io=new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+  }),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

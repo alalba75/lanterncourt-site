@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Page Not Found — Lantern Court</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0d12'/%3E%3Cpath d='M16 5 L24 11 L24 22 L16 27 L8 22 L8 11 Z' fill='none' stroke='%23c98f4a' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23c98f4a'/%3E%3C/svg%3E" />
+<style>
+  :root{--ink:#0b0d12;--ember:#c98f4a;--bone:#e8e4dc;--bone-dim:#8d8a82;--line:rgba(201,143,74,.2);}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--bone);font-family:'Archivo',sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:2rem}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;opacity:.035;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+  ::selection{background:var(--ember);color:var(--ink)}
+  h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(3rem,8vw,6rem);color:var(--bone);line-height:1.1;margin-bottom:.5rem}
+  .container{max-width:600px;text-align:center;position:relative;z-index:1}
+  .number{font-size:clamp(6rem,15vw,12rem);color:var(--ember);opacity:.15;line-height:1;margin-bottom:1rem}
+  p{font-size:1.1rem;line-height:1.8;color:var(--bone-dim);margin-bottom:2rem}
+  a{display:inline-block;background:var(--ember);color:var(--ink);padding:.8rem 1.8rem;border-radius:2px;text-decoration:none;font-weight:600;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;transition:background .25s}
+  a:hover{background:var(--bone);color:var(--ink)}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="number">404</div>
+  <h1>Page not found.</h1>
+  <p>The page you're looking for doesn't exist. It may have been moved or removed.</p>
+  <a href="index.html">Return Home</a>
+</div>
+
+</body>
+</html>

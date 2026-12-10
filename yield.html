@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yield, Six-Part Limited Drama Series | Lantern Court</title>
+<meta name="description" content="Yield is a six-part Australian limited drama series by Lantern Court. A wrongful conviction unravels fourteen years after a Queensland forensic science scandal. In development." />
+<meta property="og:title" content="Yield, Six-Part Limited Series by Lantern Court" />
+<meta property="og:description" content="An innocent man. Fourteen years wrongfully convicted. A junior scientist finds a buried footnote. Yield is a 6-part forensic limited drama series in development by Lantern Court." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://lanterncourt.au/yield" />
+<meta property="og:image" content="https://lanterncourt.au/assets/images/yield/yield-og.jpg" />
+<link rel="canonical" href="https://lanterncourt.au/yield" />
+<meta property="og:url" content="https://lanterncourt.au/yield" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0d12'/%3E%3Cpath d='M16 5 L24 11 L24 22 L16 27 L8 22 L8 11 Z' fill='none' stroke='%23c98f4a' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23c98f4a'/%3E%3C/svg%3E" />
+<style>
+  :root{
+    --ink:#0b0d12;--ink-2:#10131c;--panel:#141824;
+    --ember:#c98f4a;--ember-dim:#8a6638;
+    --bone:#e8e4dc;--bone-dim:#8d8a82;
+    --line:rgba(201,143,74,.2);--line-soft:rgba(232,228,220,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--bone);font-family:'Archivo',sans-serif;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;
+    opacity:.035;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  ::selection{background:var(--ember);color:var(--ink)}
+  a{color:inherit}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:500}
+  .eyebrow{font-family:'Archivo',sans-serif;font-size:.7rem;font-weight:600;
+    letter-spacing:.34em;text-transform:uppercase;color:var(--ember);display:block}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:1.25rem clamp(1.4rem,5vw,4.5rem);
+    background:linear-gradient(to bottom,rgba(11,13,18,.97),rgba(11,13,18,0));
+    transition:background .4s,padding .4s;border-bottom:1px solid transparent}
+  nav.scrolled{background:rgba(11,13,18,.98);padding:.8rem clamp(1.4rem,5vw,4.5rem);
+    border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .brand svg{height:32px;width:auto;display:block}
+  .brand .name{font-family:'Fraunces',serif;font-size:1.2rem;letter-spacing:.04em;color:var(--bone)}
+  .brand .name b{color:var(--ember);font-weight:500}
+  .nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+  .nav-links a{text-decoration:none;color:var(--bone-dim);font-size:.76rem;
+    letter-spacing:.13em;text-transform:uppercase;transition:color .25s}
+  .nav-links a:hover,.nav-links a.active{color:var(--ember)}
+  .nav-links a.cta-link{color:var(--ember);border:1px solid var(--line);
+    padding:.5rem .95rem;border-radius:2px;transition:background .25s,color .25s}
+  .nav-links a.cta-link:hover{background:var(--ember);color:var(--ink)}
+  .nav-toggle{display:none;background:none;border:none;color:var(--ember);font-size:1.4rem;cursor:pointer}
+  @media(max-width:820px){
+    .nav-links{display:none;position:absolute;top:100%;right:0;left:0;
+      flex-direction:column;background:var(--ink-2);padding:1.2rem;gap:1.1rem;
+      border-bottom:1px solid var(--line)}
+    .nav-links.open{display:flex}
+    .nav-toggle{display:block}}
+
+
+  /* KEY ART */
+  .hero-bg .hero-img{position:absolute;top:0;right:0;width:66%;height:100%;object-fit:cover;object-position:left 28%;opacity:.88}
+  .hero-bg .hero-fade{position:absolute;inset:0;z-index:1;background:linear-gradient(to right,rgba(11,13,18,1) 0%,rgba(11,13,18,1) 34%,rgba(11,13,18,.55) 48%,rgba(11,13,18,0) 66%),linear-gradient(to top,rgba(11,13,18,1),transparent 26%),linear-gradient(to bottom,rgba(11,13,18,.7),transparent 18%)}
+  @media(max-width:820px){.hero-bg .hero-img{width:100%;opacity:.35}.hero-bg .hero-fade{background:linear-gradient(to top,rgba(11,13,18,1),rgba(11,13,18,.55))}}
+  .keyart{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.8rem}
+  .keyart figure{margin:0;border:1px solid var(--line);background:var(--panel)}
+  .keyart img,.moodboard img{display:block;width:100%;height:auto}
+  .keyart figcaption,.moodboard figcaption{font-family:'Archivo',sans-serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--bone-dim);padding:.8rem 1rem}
+  .moodboard{margin:1.2rem 0 0;border:1px solid var(--line);background:var(--panel)}
+  @media(max-width:820px){.keyart{grid-template-columns:1fr}}
+
+  /* HERO */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;
+    padding:10rem clamp(1.4rem,6vw,5rem) 6rem;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg::before{content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(ellipse 55% 65% at 85% 35%,rgba(201,143,74,.13),transparent 70%),
+      radial-gradient(ellipse 60% 50% at 5% 90%,rgba(20,24,36,.95),transparent)}
+  .hero-bg::after{content:"";position:absolute;inset:0;opacity:.45;
+    background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),
+      linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(ellipse 70% 70% at 75% 40%,#000,transparent 75%);
+    mask-image:radial-gradient(ellipse 70% 70% at 75% 40%,#000,transparent 75%)}
+  .hero-inner{position:relative;z-index:2;max-width:900px}
+  .hero-inner>*{opacity:0;animation:rise 1.05s cubic-bezier(.2,.7,.2,1) forwards;
+    transform:translateY(28px)}
+  .hero-inner>*:nth-child(1){animation-delay:.1s}
+  .hero-inner>*:nth-child(2){animation-delay:.28s}
+  .hero-inner>*:nth-child(3){animation-delay:.46s}
+  .hero-inner>*:nth-child(4){animation-delay:.64s}
+  .hero-inner>*:nth-child(5){animation-delay:.8s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .hero-pills{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .pill{font-family:'Archivo',sans-serif;font-size:.62rem;letter-spacing:.2em;
+    text-transform:uppercase;padding:.3rem .75rem;border:1px solid var(--line);
+    color:var(--ember);border-radius:2px}
+  .pill.filled{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .hero h1{font-size:clamp(5rem,14vw,12rem);line-height:.88;letter-spacing:-.02em;
+    color:var(--bone);margin-bottom:.5rem}
+  .hero h1 em{font-style:italic;color:var(--ember)}
+  .hero-series{font-family:'Archivo',sans-serif;font-size:.72rem;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--bone-dim);margin-bottom:1.6rem}
+  .hero-sub{max-width:600px;font-size:1.05rem;line-height:1.8;color:var(--bone-dim);margin-bottom:2rem}
+  .hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;cursor:pointer;
+    font-family:'Archivo',sans-serif;font-weight:600;font-size:.76rem;
+    letter-spacing:.16em;text-transform:uppercase;padding:.95rem 1.7rem;
+    border-radius:2px;transition:background .25s,transform .15s,color .25s;
+    border:1px solid var(--ember)}
+  .btn-solid{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .btn-solid:hover{background:var(--bone);border-color:var(--bone)}
+  .btn-ghost{background:transparent;color:var(--ember)}
+  .btn-ghost:hover{background:rgba(201,143,74,.1)}
+  .btn:active{transform:scale(.97)}
+
+  /* MAIN */
+  main{max-width:1100px;margin:0 auto;padding:6rem clamp(1.4rem,6vw,5rem)}
+  .divider{width:100%;height:1px;
+    background:linear-gradient(to right,var(--ember),transparent);
+    margin:4rem 0;opacity:.3}
+  section.block{margin-bottom:5rem}
+  .sec-label{font-family:'Archivo',sans-serif;font-size:.62rem;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--ember);margin-bottom:.8rem;
+    display:flex;align-items:center;gap:.75rem}
+  .sec-label::before{content:'';width:20px;height:1px;background:var(--ember)}
+  h2.sec-title{font-family:'Fraunces',serif;font-size:clamp(2rem,4vw,3rem);
+    color:var(--bone);line-height:1.05;margin-bottom:1.4rem}
+  h2.sec-title em{font-style:italic;color:var(--ember)}
+
+  /* LOGLINE BAND */
+  .logline-band{margin-bottom:3rem;padding:2.4rem 2.8rem;
+    background:linear-gradient(135deg,var(--panel),var(--ink-2));
+    border:1px solid var(--line);border-left:3px solid var(--ember);
+    border-radius:3px}
+  @media(max-width:680px){.logline-band{padding:1.8rem 1.6rem}}
+  .logline-text{font-family:'Fraunces',serif;font-style:italic;font-weight:400;
+    font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.5;color:var(--bone);
+    max-width:880px}
+
+  /* SPECS */
+  .specs{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;
+    background:var(--line-soft);border:1px solid var(--line-soft);margin-bottom:5rem}
+  @media(max-width:700px){.specs{grid-template-columns:repeat(2,1fr)}}
+  .spec{background:var(--ink);padding:1.6rem 1.2rem;text-align:center}
+  .spec .val{font-family:'Fraunces',serif;font-size:1.6rem;color:var(--ember);line-height:1}
+  .spec .lbl{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--bone-dim);margin-top:.4rem}
+
+  /* TWO COL */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+  @media(max-width:860px){.two-col{grid-template-columns:1fr;gap:2.5rem}}
+  .two-col p{font-size:1rem;line-height:1.85;color:var(--bone-dim);margin-bottom:1rem}
+  .two-col p strong{color:var(--bone);font-weight:500}
+
+  /* EPISODE GRID */
+  .ep-grid{display:grid;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+  .ep-row{background:var(--ink);display:grid;grid-template-columns:64px 1fr auto;
+    align-items:start;padding:1.6rem;gap:1.5rem;
+    transition:background .25s,border-left .25s;
+    border-left:3px solid transparent}
+  .ep-row:hover{background:var(--ink-2);border-left-color:var(--ember)}
+  .ep-num{font-family:'Fraunces',serif;font-size:2rem;color:var(--ember);
+    line-height:1;opacity:.6}
+  .ep-title{font-family:'Fraunces',serif;font-size:1.25rem;color:var(--bone);margin-bottom:.4rem}
+  .ep-desc{font-size:.88rem;line-height:1.65;color:var(--bone-dim)}
+  .ep-runtime{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--bone-dim);white-space:nowrap;padding-top:.3rem}
+
+  /* TONAL REFS */
+  .ref-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  @media(max-width:680px){.ref-grid{grid-template-columns:1fr}}
+  .ref-card{background:var(--ink-2);border:1px solid var(--line-soft);
+    border-radius:3px;padding:1.6rem;transition:border-color .3s}
+  .ref-card:hover{border-color:var(--line)}
+  .ref-card .show{font-family:'Fraunces',serif;font-size:1.2rem;color:var(--bone);margin-bottom:.4rem}
+  .ref-card .ref-meta{font-family:'Archivo',sans-serif;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);margin-bottom:.7rem;opacity:.9}
+  .ref-card .why{font-size:.85rem;line-height:1.65;color:var(--bone-dim)}
+  .industry-context{margin-top:3rem;padding:1.6rem 2rem;background:var(--ink-2);border-left:3px solid var(--ember);border-radius:3px;font-size:.88rem;line-height:1.7;color:var(--bone-dim)}
+  .industry-context strong{color:var(--ember);font-weight:600}
+
+  /* POC BAND */
+  .poc-band{background:linear-gradient(135deg,var(--panel),var(--ink-2));
+    border:1px solid var(--line);border-left:3px solid var(--ember);
+    padding:2.5rem 3rem;margin:4rem 0;display:grid;
+    grid-template-columns:1fr auto;gap:2rem;align-items:center}
+  @media(max-width:680px){.poc-band{grid-template-columns:1fr;gap:1.5rem}}
+  .poc-band h3{font-family:'Fraunces',serif;font-size:1.8rem;color:var(--bone);margin-bottom:.6rem}
+  .poc-band p{font-size:.95rem;line-height:1.75;color:var(--bone-dim)}
+
+  /* PITCH PACKAGE */
+  .pitch-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  @media(max-width:680px){.pitch-grid{grid-template-columns:1fr}}
+  .pitch-item{background:var(--ink-2);border:1px solid var(--line-soft);
+    padding:1.6rem;display:flex;align-items:flex-start;gap:1rem;
+    border-radius:3px;transition:border-color .3s}
+  .pitch-item:hover{border-color:var(--line)}
+  .pitch-icon{width:36px;height:36px;flex-shrink:0;color:var(--ember)}
+  .pitch-item h4{font-family:'Fraunces',serif;font-size:1.05rem;color:var(--bone);margin-bottom:.3rem}
+  .pitch-item p{font-size:.85rem;line-height:1.6;color:var(--bone-dim)}
+
+  /* COMPANY DETAILS */
+  .company-block{background:var(--ink-2);border:1px solid var(--line-soft);
+    padding:2rem 2.5rem}
+  .company-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 3rem;flex-wrap:wrap}
+  @media(max-width:680px){.company-grid{grid-template-columns:1fr 1fr}}
+  .company-field .k{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--ember);margin-bottom:.3rem}
+  .company-field .v{color:var(--bone)}
+  .company-field a{color:var(--bone);text-decoration:none}
+
+  /* REVEAL */
+  .reveal{opacity:0;transform:translateY(28px);
+    transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    .reveal,.hero-inner>*{opacity:1!important;transform:none!important;animation:none!important}}
+
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);padding:2.8rem clamp(1.4rem,6vw,5rem)}
+  .foot-wrap{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;
+    align-items:center;flex-wrap:wrap;gap:1.2rem}
+  .foot-links{display:flex;gap:1.6rem;list-style:none}
+  .foot-links a{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--bone-dim);text-decoration:none;transition:color .25s}
+  .foot-links a:hover{color:var(--ember)}
+  .foot-legal{width:100%;text-align:center;font-size:.68rem;color:var(--bone-dim);
+    letter-spacing:.06em;margin-top:1.6rem;padding-top:1.6rem;
+    border-top:1px solid var(--line-soft)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TVSeries",
+  "name": "Yield",
+  "description": "A six-part limited drama series. An innocent man sits fourteen years into a wrongful conviction when a junior scientist finds a buried footnote in the original DNA report. The show is structured as an ensemble opener, four single-point-of-view episodes, and an ensemble close, following a forensic scientist, the wrongfully convicted man's identical twin, the original detective, and the laboratory director who has been protecting the institution's reputation for fourteen years.",
+  "creator": {"@type": "Organization", "name": "Lantern Court"},
+  "numberOfEpisodes": 6,
+  "numberOfSeasons": 1,
+  "episodeLength": "PT55M",
+  "genre": ["Drama", "Crime", "Forensic Thriller"],
+  "contentRating": "MA",
+  "countryOfOrigin": "AU",
+  "inLanguage": "en-AU",
+  "productionCompany": {
+    "@type": "Organization",
+    "name": "Lantern Court",
+    "url": "https://lanterncourt.au"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="brand" href="index.html" aria-label="Lantern Court home">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3 L33 11 L33 29 L20 37 L7 29 L7 11 Z" stroke="#c98f4a" stroke-width="1.6"/>
+      <path d="M20 12 L26 16 L26 24 L20 28 L14 24 L14 16 Z" stroke="#e8e4dc" stroke-width="1.1" opacity=".6"/>
+      <circle cx="20" cy="20" r="3.4" fill="#c98f4a"/>
+    </svg>
+    <span class="name">Lantern <b>Court</b></span>
+  </a>
+    <ul class="nav-links" id="navlinks">
+    <li><a href="studio.html">Studio</a></li>
+    <li><a href="index.html#slate">Slate</a></li>
+    <li><a href="index.html#team">Team</a></li>
+    <li><a href="previous-works.html">Previous Works</a></li>
+    <li><a href="investors.html">Investors</a></li>
+    <li><a href="index.html#contact" class="cta-link">Get in Touch</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><img class="hero-img" src="assets/images/yield/yield-hero.jpg" alt="" loading="eager"><div class="hero-fade"></div></div>
+  <div class="hero-inner">
+    <div class="hero-pills">
+      <span class="pill filled">In Development</span>
+      <span class="pill">Limited Series</span>
+      <span class="pill">6 Episodes</span>
+      <span class="pill">Forensic Drama</span>
+    </div>
+    <h1><em>Yield</em></h1>
+    <p class="hero-series">An Australian Limited Drama Series | 6 &times; 55 min | Lantern Court</p>
+    <p class="hero-sub">An innocent man sits fourteen years into a wrongful conviction for his identical twin's crime in this Australian forensic drama series. Across six episodes, four institutions, two families, and a buried footnote, the case unravels from the inside out, told in turn by the junior scientist who found it, the twin who walked free, the detective who closed the file, and the director who kept the institution's reputation whole.</p>
+    <div class="hero-actions">
+      <a href="#synopsis" class="btn btn-solid">Read the Series</a>
+      <a href="index.html#contact" class="btn btn-ghost">Broadcaster Enquiry &rarr;</a>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main>
+
+  <!-- LOGLINE -->
+  <section class="block logline-band reveal" id="logline">
+    <p class="sec-label">Logline</p>
+    <p class="logline-text">The wrong twin did the time. Now a buried footnote has surfaced, and everyone who knew, from the detective to the prosecutor to the brother who walked free, has fourteen years of silence to defend.</p>
+  </section>
+
+  <!-- KEY ART -->
+  <section class="block reveal" id="look">
+    <p class="sec-label">The Look</p>
+    <h2 class="sec-title">Restrained. Procedural. Regional.</h2>
+    <p style="max-width:640px;color:var(--bone-dim);line-height:1.8">Teal shadows, one warm accent, shallow focus. Early concept art for the series, generated as development reference only; not final production design or casting.</p>
+    <div class="keyart">
+      <figure><img src="assets/images/yield/yield-key-art-double-exposure.jpg" alt="Concept art: a young forensic scientist in profile with a DNA helix and gel bands overlaid, a lab bench and case file below" loading="lazy"><figcaption>Priya, the science, the system</figcaption></figure>
+      <figure><img src="assets/images/yield/yield-key-art-closeup.jpg" alt="Concept art: a forensic scientist's face lit by a lab lightbox showing DNA bands, police lights blurred behind her" loading="lazy"><figcaption>The moment of noticing</figcaption></figure>
+    </div>
+    <figure class="moodboard"><img src="assets/images/yield/yield-mood-board.jpg" alt="YIELD mood board: key art, lab, prison and visits-room frames, with colour palette and tonal notes" loading="lazy"><figcaption>Mood board v1</figcaption></figure>
+  </section>
+
+  <!-- AUDIENCE + FORMAT -->
+  <section class="block">
+    <div class="pitch-grid reveal" style="margin-bottom:2.5rem;grid-template-columns:1fr">
+      <div class="pitch-item">
+        <svg class="pitch-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="18" cy="14" r="6"/><path d="M6 30c0-6.6 5.4-12 12-12s12 5.4 12 12"/>
+        </svg>
+        <div>
+          <h4>Target Audience</h4>
+          <p><strong>ANZ primary:</strong> adults 35&ndash;64, tertiary-educated, metropolitan, already watching ABC, SBS, Stan and Binge prestige crime. Cares about institutional-failure stories with emotional payoff.<br/><br/><strong>Global primary:</strong> 30&ndash;60 prestige-crime audience who watched <em>Unbelievable</em>, <em>Mare of Easttown</em>, <em>The Staircase</em>. Procedurally grounded, morally argued, character-led.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <div class="specs reveal">
+    <div class="spec"><div class="val">6</div><div class="lbl">Episodes</div></div>
+    <div class="spec"><div class="val">55</div><div class="lbl">Min per Episode</div></div>
+    <div class="spec"><div class="val">14</div><div class="lbl">Years of Injustice</div></div>
+    <div class="spec"><div class="val">QLD</div><div class="lbl">Setting</div></div>
+    <div class="spec"><div class="val">MA</div><div class="lbl">Classification</div></div>
+  </div>
+
+  <!-- SYNOPSIS -->
+  <section class="block" id="synopsis">
+    <div class="two-col reveal">
+      <div>
+        <p class="sec-label">The Story</p>
+        <h2 class="sec-title">A wrongful conviction. Fourteen years. One <em>footnote</em>.</h2>
+        <p><strong>Danny Carew</strong> has served fourteen years of a life sentence for a murder his identical twin brother committed. The conviction rested on DNA evidence from a Queensland forensic laboratory, evidence that was subtly, catastrophically wrong.</p>
+        <p>When <strong>Priya Nair</strong>, a junior scientist auditing old case files, finds a single buried footnote in the original report, she doesn't understand what she's looking at. Her supervisor tells her to leave it alone. She doesn't.</p>
+        <p>What follows is a six-episode unravelling, of a conviction, of a forensic institution, of a family, and of the justice system's capacity to admit when it got it wrong.</p>
+      </div>
+      <div>
+        <p class="sec-label">The World</p>
+        <h2 class="sec-title">Queensland forensic drama, truth the <em>system</em> can't afford.</h2>
+        <p>This Australian limited drama series is set against the real and documented history of Queensland's forensic science laboratories: a world of underfunded institutions, career pressure, political interference, and the slow bureaucratic violence of a system designed to convict rather than discover.</p>
+        <p>The series spans two timelines: the original investigation in 2012, and the present-day audit that threatens to expose it. As Priya pulls on the thread, the characters from the past (the detectives, the prosecutor, the twins' family) are forced to reckon with what they knew, what they chose not to know, and what they still stand to lose.</p>
+        <p>The series picks up where <strong>Onus Probandi</strong> left off, taking the forensic thriller short film and expanding its world, its stakes, and its emotional scope into a full limited drama.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- COMPARABLES -->
+  <section class="block">
+    <p class="sec-label reveal">Comparable Australian Titles</p>
+    <h2 class="sec-title reveal">Where <em>Yield</em> sits in the Australian market.</h2>
+    <p class="reveal" style="max-width:780px;color:var(--bone-dim);font-size:1rem;line-height:1.8;margin-bottom:2.5rem">
+      Yield is positioned alongside three recent Australian prestige crime dramas that have broken out commercially and internationally, and within Screen Queensland's record-breaking production year, as Queensland became the #1 state for screen production in Australia for the first time.
+    </p>
+
+    <div class="ref-grid reveal">
+      <div class="ref-card">
+        <div class="show">Black Snow</div>
+        <div class="ref-meta">Stan &middot; 2023&ndash;2024 &middot; 2 seasons &middot; QLD-set cold case drama</div>
+        <div class="why">
+          The closest on-genre Australian comparable. Queensland-set cold-case forensic drama supported by Screen Queensland. Season 2 commissioned within six months of S1's premiere, the kind of fast-renewal arc that signals a market fit for limited-series forensic crime.
+        </div>
+      </div>
+
+      <div class="ref-card">
+        <div class="show">Harrow</div>
+        <div class="ref-meta">ABC &middot; 2018&ndash;2021 &middot; 3 seasons &middot; Brisbane-set forensic pathologist drama</div>
+        <div class="why">
+          The format and budget template for an Australian forensic drama series. Produced by Hoodlum Entertainment for ABC, filmed in Brisbane and SE Queensland, distributed internationally by ABC Studios International. Three consecutive seasons, warm local reception, internationally sold, the proof that an Australian forensic premise can sustain an audience and travel.
+        </div>
+      </div>
+
+      <div class="ref-card">
+        <div class="show">The Newsreader</div>
+        <div class="ref-meta">ABC &middot; 2021&ndash;2023 &middot; 2 seasons &middot; AACTA Best Drama Series 2022</div>
+        <div class="why">
+          The award and broadcast precedent for a prestige Australian limited drama. Won AACTA Best Drama Series, ranked top of iview on launch, sold to BBC Four, TVNZ and SVT (Sweden). Proof that an Australian prestige drama with serious subject matter can win locally and travel to European public broadcasters.
+        </div>
+      </div>
+    </div>
+
+    <div class="industry-context reveal">
+      <p style="margin:0">
+        <strong>Industry context.</strong> Australian drama production reached a record <strong>$2.7B in 2024&ndash;25</strong> (Screen Australia Drama Report, December 2025), with Queensland accounting for <strong>34% of national spend</strong>, a record <strong>$925M</strong>, making QLD the #1 state for screen production for the first time. Cost-per-hour on TV/SVOD titles rose across the board, with subscription streaming and SVOD at <strong>$492M across 18 titles</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- POC BAND -->
+  <div class="poc-band reveal">
+    <div>
+      <h3>Proof of Concept: <em>Onus Probandi</em></h3>
+      <p>The short film <strong>Onus Probandi</strong> (18 min, completed 2026) was produced as a proof of concept for this series, establishing the visual language, interrogation-room tension, and forensic procedural tone that will define Yield. Available for screener on request.</p>
+    </div>
+    <a href="onus-probandi.html" class="btn btn-solid" style="white-space:nowrap">View Short Film &rarr;</a>
+  </div>
+
+  <!-- COMPANY DETAILS -->
+  <section class="block reveal">
+    <div class="company-block">
+      <p class="sec-label" style="margin-bottom:1.4rem">Production Company</p>
+      <div class="company-grid">
+        <div class="company-field">
+          <div class="k">Company</div>
+          <div class="v">Lantern Court</div>
+        </div>
+        <div class="company-field">
+          <div class="k">Location</div>
+          <div class="v">Brisbane, Queensland, Australia</div>
+        </div>
+        <div class="company-field">
+          <div class="k">Producer</div>
+          <div class="v">Adrian Alback</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-wrap">
+    <a class="brand" href="index.html" aria-label="Lantern Court">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 3 L33 11 L33 29 L20 37 L7 29 L7 11 Z" stroke="#c98f4a" stroke-width="1.6"/>
+        <path d="M20 12 L26 16 L26 24 L20 28 L14 24 L14 16 Z" stroke="#e8e4dc" stroke-width="1.1" opacity=".6"/>
+        <circle cx="20" cy="20" r="3.4" fill="#c98f4a"/>
+      </svg>
+      <span class="name">Lantern <b>Court</b></span>
+    </a>
+        <ul class="foot-links">
+      <li><a href="studio.html">Studio</a></li>
+      <li><a href="index.html#slate">Slate</a></li>
+      <li><a href="previous-works.html">Previous Works</a></li>
+      <li><a href="investors.html">Investors</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+  <div class="foot-legal">
+    &copy; MMXXVI Lantern Court &middot; Television &amp; Film Production &middot; Brisbane, Queensland, Australia &middot; All rights reserved.
+  </div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40));
+  document.querySelectorAll('#navlinks a').forEach(a=>
+    a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+  const io=new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+  }),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

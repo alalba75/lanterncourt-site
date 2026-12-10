@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Lantern Court Films — Primary Mark
+  Geometry: pointy-top hexagon, lantern ratio 13:17 (w:h).
+  Generated from a single source of truth so all six brand assets share
+  identical proportions.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Lantern Court Films mark">
+  <title>Lantern Court Films — Mark</title>
+  <path d="M 512.0 152.0 L 787.29 332.0 L 787.29 692.0 L 512.0 872.0 L 236.71 692.0 L 236.71 332.0 Z" fill="none" stroke="#c98f4a" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M 512.0 296.0 L 677.18 404.0 L 677.18 620.0 L 512.0 728.0 L 346.82 620.0 L 346.82 404.0 Z" fill="none" stroke="#e8e4dc" stroke-width="14" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M 436.0 468.0 A 76.0 76.0 0 0 1 588.0 468.0 L 588.0 536.0 A 76.0 76.0 0 0 1 436.0 536.0 Z" fill="#c98f4a"/>
+  <path d="M 476.0 480.0 A 18.0 18.0 0 0 1 512.0 480.0 L 512.0 504.0 A 18.0 18.0 0 0 1 476.0 504.0 Z" fill="#e8e4dc" opacity="0.35"/>
+</svg>

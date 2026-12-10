@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Lantern Court Films — Monogram (LC)
+  L: vertical leg + horizontal foot, all using one stroke weight.
+  C: 240° arc opening to the right (proper letter C, curve on the left).
+  Ember dot at the C's centre, slightly below.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Lantern Court monogram">
+  <title>Lantern Court Monogram</title>
+  <path d="M 512.0 80.0 L 842.35 296.0 L 842.35 728.0 L 512.0 944.0 L 181.65 728.0 L 181.65 296.0 Z" fill="#0b0d12" stroke="#c98f4a" stroke-width="20" stroke-linejoin="round"/>
+  <g fill="none" stroke="#e8e4dc" stroke-width="64" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 380 300 L 380 720 L 540 720"/>
+    <path d="M 770.00 621.24 A 140 140 0 1 1 770.00 378.76"/>
+  </g>
+  <circle cx="700" cy="550" r="28" fill="#c98f4a"/>
+</svg>

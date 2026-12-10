@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Lantern Court Films — Horizontal Lockup (Dark Background)
+  Mark on left (240x240 at 60,40), wordmark right of x=340.
+  viewBox is 1320 wide so the Fraunces wordmark fits with margin.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 320" role="img" aria-label="Lantern Court Films">
+  <title>Lantern Court Films</title>
+  <path d="M 180.0 66.4 L 251.58 113.2 L 251.58 206.8 L 180.0 253.6 L 108.42 206.8 L 108.42 113.2 Z" fill="none" stroke="#0b0d12" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 180.0 103.84 L 222.95 131.92 L 222.95 188.08 L 180.0 216.16 L 137.05 188.08 L 137.05 131.92 Z" fill="none" stroke="#e8e4dc" stroke-width="3" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M 160.344 147.83200000000002 A 19.656000000000002 19.656000000000002 0 0 1 199.656 147.83200000000002 L 199.656 166.552 A 19.656000000000002 19.656000000000002 0 0 1 160.344 166.552 Z" fill="#c98f4a"/>
+  <path d="M 157.536 148.76799999999997 A 11.232000000000001 11.232000000000001 0 0 1 180.0 148.76799999999997 L 180.0 152.512 A 11.232000000000001 11.232000000000001 0 0 1 157.536 152.512 Z" fill="#e8e4dc" opacity="0.35"/>
+  <text x="340" y="190" font-family="'Fraunces', 'Times New Roman', serif" font-weight="500" font-size="140" letter-spacing="6" fill="#e8e4dc">Lantern <tspan fill="#c98f4a">Court</tspan></text>
+  <text x="344" y="240" font-family="'Archivo', 'Helvetica Neue', sans-serif" font-weight="600" font-size="20" letter-spacing="9" fill="#8a6638">TELEVISION &amp; FILM  &#xB7;  EST. MMXXVI  &#xB7;  BRISBANE</text>
+</svg>

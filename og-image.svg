@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Lantern Court Films — Open Graph / Social Share Image
+  1200x630, the standard size for Facebook, Twitter, LinkedIn, Slack.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Lantern Court Films">
+  <title>Lantern Court Films</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c98f4a" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#c98f4a" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0b0d12"/>
+  <circle cx="600" cy="315" r="320" fill="url(#glow)"/>
+  <path d="M 600.0 12.8 L 743.15 106.4 L 743.15 293.6 L 600.0 387.2 L 456.85 293.6 L 456.85 106.4 Z" fill="none" stroke="#c98f4a" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M 600.0 87.68 L 685.89 143.84 L 685.89 256.16 L 600.0 312.32 L 514.11 256.16 L 514.11 143.84 Z" fill="none" stroke="#e8e4dc" stroke-width="7" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M 560.688 175.664 A 39.312000000000005 39.312000000000005 0 0 1 639.312 175.664 L 639.312 213.10399999999998 A 39.312000000000005 39.312000000000005 0 0 1 560.688 213.10399999999998 Z" fill="#c98f4a"/>
+  <path d="M 555.0719999999999 177.536 A 22.464000000000002 22.464000000000002 0 0 1 600.0 177.536 L 600.0 185.024 A 22.464000000000002 22.464000000000002 0 0 1 555.0719999999999 185.024 Z" fill="#e8e4dc" opacity="0.35"/>
+  <text x="600" y="540" font-family="'Fraunces', 'Times New Roman', serif" font-weight="500" font-size="92" letter-spacing="4" fill="#e8e4dc" text-anchor="middle">Lantern <tspan fill="#c98f4a">Court</tspan></text>
+  <text x="600" y="580" font-family="'Archivo', 'Helvetica Neue', sans-serif" font-weight="600" font-size="20" letter-spacing="8" fill="#8a6638" text-anchor="middle">TELEVISION &amp; FILM  &#xB7;  EST. MMXXVI  &#xB7;  BRISBANE</text>
+</svg>

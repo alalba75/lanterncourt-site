@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lantern Court — Australian Drama Production Company | Brisbane QLD</title>
+<meta name="description" content="Lantern Court is an independent Brisbane production company developing character-driven Australian drama across series, short film, and long-form documentary. Slate includes The Associates (legal drama), Yield (forensic limited series), Pop Goes the Neighbour (two-part telemovie), Onus Probandi (short film) and Blue Hermit (music documentary, 2027)." />
+<meta property="og:title" content="Lantern Court — Television & Film Production" />
+<meta property="og:description" content="Independent Australian production company. Slate: The Associates (legal drama, in development), Yield (forensic limited series), Pop Goes the Neighbour (two-part telemovie), Onus Probandi (short film) and Blue Hermit (music documentary, in production for 2027)." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://lanterncourt.au/" />
+<meta property="og:image" content="https://lanterncourt.au/assets/images/michael%20and%20ana.jpeg" />
+<link rel="canonical" href="https://lanterncourt.au/" />
+<meta property="og:url" content="https://lanterncourt.au/" />
+<meta property="og:image" content="https://lanterncourt.au/og-image.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0d12'/%3E%3Cpath d='M16 5 L24 11 L24 22 L16 27 L8 22 L8 11 Z' fill='none' stroke='%23c98f4a' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23c98f4a'/%3E%3C/svg%3E" />
+<style>
+  :root{
+    --ink:#0b0d12;
+    --ink-2:#10131c;
+    --panel:#141824;
+    --ember:#c98f4a;
+    --ember-dim:#8a6638;
+    --bone:#e8e4dc;
+    --bone-dim:#8d8a82;
+    --line:rgba(201,143,74,.2);
+    --line-soft:rgba(232,228,220,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink);color:var(--bone);
+    font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:999;
+    opacity:.035;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  ::selection{background:var(--ember);color:var(--ink)}
+  a{color:inherit}
+
+  h1,h2,h3,.display{font-family:'Fraunces',serif;font-weight:500}
+  .eyebrow{font-family:'Archivo',sans-serif;font-size:.7rem;font-weight:600;
+    letter-spacing:.34em;text-transform:uppercase;color:var(--ember);display:block}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:1.25rem clamp(1.4rem,5vw,4.5rem);
+    background:linear-gradient(to bottom,rgba(11,13,18,.97),rgba(11,13,18,0));
+    transition:background .4s,padding .4s,border-color .4s;
+    border-bottom:1px solid transparent;
+  }
+  nav.scrolled{background:rgba(11,13,18,.98);padding:.8rem clamp(1.4rem,5vw,4.5rem);
+    border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .brand svg{height:32px;width:auto;display:block}
+  .brand .name{font-family:'Fraunces',serif;font-size:1.2rem;letter-spacing:.04em;
+    color:var(--bone)}
+  .brand .name b{color:var(--ember);font-weight:500}
+  .nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+  .nav-links a{text-decoration:none;color:var(--bone-dim);font-size:.76rem;
+    letter-spacing:.13em;text-transform:uppercase;transition:color .25s}
+  .nav-links a:hover{color:var(--ember)}
+  .nav-links a.cta-link{color:var(--ember);border:1px solid var(--line);
+    padding:.5rem .95rem;border-radius:2px;transition:background .25s,color .25s}
+  .nav-links a.cta-link:hover{background:var(--ember);color:var(--ink)}
+  .nav-toggle{display:none;background:none;border:none;color:var(--ember);
+    font-size:1.4rem;cursor:pointer}
+  @media(max-width:820px){
+    .nav-links{display:none;position:absolute;top:100%;right:0;left:0;
+      flex-direction:column;background:var(--ink-2);padding:1.2rem;gap:1.1rem;
+      border-bottom:1px solid var(--line)}
+    .nav-links.open{display:flex}
+    .nav-toggle{display:block}
+  }
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    min-height:100vh;position:relative;display:flex;align-items:center;
+    padding:8rem clamp(1.4rem,6vw,5rem) 5rem;overflow:hidden;
+  }
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg::before{content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(ellipse 50% 60% at 78% 30%,rgba(201,143,74,.16),transparent 70%),
+      radial-gradient(ellipse 80% 60% at 10% 100%,rgba(20,24,36,.95),transparent);
+  }
+  /* faint lantern light grid */
+  .hero-bg::after{content:"";position:absolute;inset:0;opacity:.5;
+    background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),
+      linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(ellipse 70% 70% at 70% 40%,#000,transparent 75%);
+            mask-image:radial-gradient(ellipse 70% 70% at 70% 40%,#000,transparent 75%);
+  }
+  .hero-inner{position:relative;z-index:2;max-width:880px}
+  .hero-inner>*{opacity:0;animation:rise 1.05s cubic-bezier(.2,.7,.2,1) forwards}
+  .hero-inner>*:nth-child(1){animation-delay:.1s}
+  .hero-inner>*:nth-child(2){animation-delay:.28s}
+  .hero-inner>*:nth-child(3){animation-delay:.46s}
+  .hero-inner>*:nth-child(4){animation-delay:.64s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .hero-inner>*{transform:translateY(28px)}
+  .hero h1{
+    font-size:clamp(2.9rem,7vw,6rem);line-height:1.02;letter-spacing:-.01em;
+    color:var(--bone);margin-top:1.2rem;
+  }
+  .hero h1 em{font-style:italic;color:var(--ember)}
+  .hero-sub{margin-top:1.6rem;max-width:540px;font-size:1.05rem;line-height:1.75;
+    color:var(--bone-dim)}
+  .hero-actions{margin-top:2.2rem;display:flex;gap:.9rem;flex-wrap:wrap}
+  .btn{
+    display:inline-block;text-decoration:none;cursor:pointer;font-family:'Archivo',sans-serif;
+    font-weight:600;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;
+    padding:.95rem 1.7rem;border-radius:2px;transition:background .25s,transform .15s,color .25s;
+    border:1px solid var(--ember);
+  }
+  .btn-solid{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .btn-solid:hover{background:var(--bone);border-color:var(--bone)}
+  .btn-ghost{background:transparent;color:var(--ember)}
+  .btn-ghost:hover{background:rgba(201,143,74,.1)}
+  .btn:active{transform:scale(.97)}
+  .scroll-cue{position:absolute;bottom:1.8rem;left:clamp(1.4rem,6vw,5rem);z-index:2;
+    font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--bone-dim);
+    display:flex;align-items:center;gap:.8rem}
+  .scroll-cue .bar{width:42px;height:1px;background:var(--ember);
+    transform-origin:left;animation:slide 2.6s infinite}
+  @keyframes slide{0%,100%{transform:scaleX(.2)}50%{transform:scaleX(1)}}
+
+  /* ---------- LAYOUT ---------- */
+  section{padding:clamp(4.5rem,10vw,8rem) clamp(1.4rem,6vw,5rem);
+    max-width:1200px;margin:0 auto;position:relative}
+  .sec-head{max-width:660px;margin-bottom:3rem}
+  .sec-head h2{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.06;
+    margin-top:.7rem;color:var(--bone)}
+  .sec-head h2 em{font-style:italic;color:var(--ember)}
+  .lede{font-size:1.04rem;line-height:1.8;color:var(--bone-dim);max-width:600px}
+
+  /* stat strip */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line-soft);border:1px solid var(--line-soft)}
+  @media(max-width:680px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--ink);padding:1.8rem 1.4rem;text-align:center}
+  .stat .n{font-family:'Fraunces',serif;font-size:2.6rem;color:var(--ember);line-height:1}
+  .stat .l{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--bone-dim);margin-top:.5rem}
+
+  /* about split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+  @media(max-width:860px){.split{grid-template-columns:1fr;gap:2.4rem}}
+  .split p{font-size:1rem;line-height:1.85;color:var(--bone-dim);margin-bottom:1rem}
+  .split p strong{color:var(--bone);font-weight:500}
+  .about-art{position:relative;aspect-ratio:4/5;border:1px solid var(--line);
+    border-radius:3px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+  .about-art svg{width:100%;height:100%;display:block}
+
+  /* slate */
+  #slate{max-width:1200px}
+  .slate-grid{display:grid;gap:1.5rem;max-width:880px}
+  .slate-docu{margin-top:3.5rem;max-width:880px}
+  .slate-subhead{font-family:'Fraunces',serif;font-size:clamp(1.5rem,2.5vw,2rem);font-weight:500;color:var(--bone);margin-bottom:1.5rem;line-height:1.1}
+  .slate-subhead::before{content:'— ';color:var(--ember)}
+  .project{
+    display:grid;grid-template-columns:300px 1fr;gap:0;
+    background:linear-gradient(150deg,var(--panel),var(--ink-2));
+    border:1px solid var(--line-soft);border-radius:4px;overflow:hidden;
+    transition:border-color .4s,transform .4s cubic-bezier(.2,.7,.2,1);
+  }
+  .project:hover{border-color:var(--line);transform:translateY(-5px)}
+  @media(max-width:720px){.project{grid-template-columns:1fr}}
+  .project-art{position:relative;min-height:230px}
+  .project-art svg{position:absolute;inset:0;width:100%;height:100%}
+  .project-body{padding:1.9rem 2rem}
+  .tag{display:inline-block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+    padding:.32rem .7rem;border:1px solid var(--line);color:var(--ember);
+    border-radius:2px;margin-bottom:1rem}
+  .tag.flagship{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .project-body h3{font-size:1.9rem;color:var(--bone);line-height:1.05}
+  .project-body .meta{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--bone-dim);margin:.5rem 0 .9rem}
+  .project-body p{font-size:.92rem;line-height:1.7;color:var(--bone-dim)}
+  .project-link{margin-top:1.1rem;display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ember);
+    text-decoration:none;border-bottom:1px solid transparent;transition:border-color .25s}
+  .project-link:hover{border-color:var(--ember)}
+
+  /* capabilities */
+  .cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  @media(max-width:780px){.cap-grid{grid-template-columns:1fr}}
+  .cap{background:var(--ink-2);border:1px solid var(--line-soft);border-radius:3px;
+    padding:1.8rem 1.6rem;transition:border-color .35s}
+  .cap:hover{border-color:var(--line)}
+  .cap .ic{width:34px;height:34px;margin-bottom:1rem}
+  .cap h3{font-size:1.35rem;color:var(--bone);margin-bottom:.5rem}
+  .cap p{font-size:.88rem;line-height:1.7;color:var(--bone-dim)}
+
+  /* approach quote */
+  .quote-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    text-align:center;padding:clamp(3.5rem,8vw,6rem) 1.5rem;max-width:none}
+  .quote-band p{font-family:'Fraunces',serif;font-style:italic;
+    font-size:clamp(1.45rem,3.4vw,2.4rem);line-height:1.5;color:var(--bone);
+    max-width:860px;margin:0 auto}
+  .quote-band .by{margin-top:1.6rem;font-size:.72rem;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--ember)}
+
+  /* team — single founder feature */
+  .founder{display:grid;grid-template-columns:300px 1fr;gap:3rem;align-items:center}
+  @media(max-width:760px){.founder{grid-template-columns:1fr;gap:2rem;text-align:left}}
+  .founder-photo{aspect-ratio:4/5;border:1px solid var(--line);border-radius:3px;
+    overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);position:relative}
+  .founder-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .founder-photo svg{width:100%;height:100%;display:block}
+  .founder-body .pos{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--ember);margin-bottom:.5rem}
+  .founder-body h3{font-family:'Fraunces',serif;font-size:clamp(2rem,4vw,2.8rem);
+    color:var(--bone);line-height:1.05;margin-bottom:1rem}
+  .founder-body p{font-size:.98rem;line-height:1.8;color:var(--bone-dim);margin-bottom:.9rem}
+  .founder-cta{margin-top:.6rem;display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ember);
+    text-decoration:none;border-bottom:1px solid transparent;transition:border-color .25s}
+  .founder-cta:hover{border-color:var(--ember)}
+
+  /* contact */
+  #contact{max-width:none;background:linear-gradient(165deg,var(--ink-2),var(--ink))}
+  .contact-wrap{max-width:1200px;margin:0 auto;display:grid;
+    grid-template-columns:1fr 1fr;gap:3.5rem}
+  @media(max-width:860px){.contact-wrap{grid-template-columns:1fr;gap:2.4rem}}
+  .field{margin-bottom:1.1rem}
+  .field label{display:block;font-size:.68rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--bone-dim);margin-bottom:.45rem}
+  .field input,.field textarea,.field select{
+    width:100%;background:rgba(0,0,0,.45);border:1px solid var(--line-soft);
+    color:var(--bone);padding:.8rem .9rem;font-family:'Archivo',sans-serif;
+    font-size:.92rem;border-radius:2px;transition:border-color .25s;
+  }
+  .field input:focus,.field textarea:focus,.field select:focus{
+    outline:none;border-color:var(--ember)}
+  .field textarea{resize:vertical;min-height:120px}
+  .formnote{margin-top:.9rem;font-size:.78rem;min-height:1.1rem;letter-spacing:.04em}
+  .contact-info p{font-size:.95rem;line-height:1.9;color:var(--bone-dim)}
+  .contact-info a{color:var(--ember);text-decoration:none}
+  .contact-info a:hover{text-decoration:underline}
+  .contact-info .row{padding:1rem 0;border-bottom:1px solid var(--line-soft)}
+  .contact-info .row:first-of-type{padding-top:0}
+  .contact-info .k{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--ember);margin-bottom:.3rem}
+
+  /* footer */
+  footer{border-top:1px solid var(--line);padding:2.8rem clamp(1.4rem,6vw,5rem)}
+  .foot-wrap{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;
+    align-items:center;flex-wrap:wrap;gap:1.2rem}
+  .foot-wrap .brand .name{font-size:1.05rem}
+  .foot-links{display:flex;gap:1.6rem;list-style:none}
+  .foot-links a{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--bone-dim);text-decoration:none;transition:color .25s}
+  .foot-links a:hover{color:var(--ember)}
+  .foot-legal{width:100%;text-align:center;font-size:.68rem;color:var(--bone-dim);
+    letter-spacing:.06em;margin-top:1.6rem;padding-top:1.6rem;
+    border-top:1px solid var(--line-soft)}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(34px);
+    transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    .reveal,.hero-inner>*{opacity:1!important;transform:none!important;animation:none!important}
+    .scroll-cue .bar{animation:none}
+  }
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Lantern Court",
+  "url": "https://lanterncourt.au",
+  "logo": "https://lanterncourt.au/assets/images/michael%20and%20ana.jpeg",
+  "description": "Independent television and film production company developing character-driven prestige drama.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Brisbane",
+    "addressRegion": "Queensland",
+    "addressCountry": "AU"
+  },
+  "sameAs": ["https://www.facebook.com/lanterncourt"]
+}
+</script>
+
+<!-- SCHEMA MARKUP: CreativeWork (The Associates) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "The Associates",
+  "description": "A ten-part legal drama exploring ambition, class, and institutional power within the Australian legal profession.",
+  "creator": {
+    "@type": "Organization",
+    "name": "Lantern Court"
+  },
+  "contentRating": "MA",
+  "numberOfEpisodes": 10,
+  "episodeLength": "PT50M",
+  "genre": ["Drama", "Legal Drama"],
+  "inLanguage": "en-AU"
+}
+</script>
+
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="nav">
+  <a class="brand" href="#top" aria-label="Lantern Court home">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3 L33 11 L33 29 L20 37 L7 29 L7 11 Z" stroke="#c98f4a" stroke-width="1.6"/>
+      <path d="M20 12 L26 16 L26 24 L20 28 L14 24 L14 16 Z" stroke="#e8e4dc" stroke-width="1.1" opacity=".6"/>
+      <circle cx="20" cy="20" r="3.4" fill="#c98f4a"/>
+    </svg>
+    <span class="name">Lantern <b>Court</b></span>
+  </a>
+    <ul class="nav-links" id="navlinks">
+    <li><a href="studio.html">Studio</a></li>
+    <li><a href="index.html#slate">Slate</a></li>
+    <li><a href="index.html#team">Team</a></li>
+    <li><a href="previous-works.html">Previous Works</a></li>
+    <li><a href="investors.html">Investors</a></li>
+    <li><a href="index.html#contact" class="cta-link">Get in Touch</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <span class="eyebrow">Television &amp; Film &middot; Est. MMXXVI</span>
+    <h1>Australian prestige drama that <em>bills you</em> for the truth.</h1>
+    <p class="hero-sub">Lantern Court is an independent Brisbane production company developing character-driven Australian prestige television for broadcasters and streamers &mdash; stories about ambition, institutions, and the price of admission to closed worlds.</p>
+    <div class="hero-actions">
+      <a href="#slate" class="btn btn-solid">See the Slate</a>
+      <a href="#contact" class="btn btn-ghost">Work With Us</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><div class="bar"></div><span>Enter</span></div>
+</header>
+
+<!-- ============ STATS ============ -->
+<section style="padding-top:clamp(3rem,7vw,5rem);padding-bottom:0">
+  <div class="stats reveal">
+    <div class="stat"><div class="n">1</div><div class="l">Flagship Series</div></div>
+    <div class="stat"><div class="n">10</div><div class="l">Episodes Written</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">Seasons Mapped</div></div>
+    <div class="stat"><div class="n">&infin;</div><div class="l">Stories to Tell</div></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="split">
+    <div class="reveal">
+      <span class="eyebrow">The Studio</span>
+      <h2 style="font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.06;margin:.7rem 0 1.4rem;font-family:'Fraunces',serif;color:var(--bone)">An independent Brisbane house for <em style="font-style:italic;color:var(--ember)">difficult, watchable</em> Australian drama.</h2>
+      <p>Lantern Court develops and produces serialised television built on a simple belief: the most commercial stories and the most honest ones are the same stories. We make shows that are <strong>funny where the world is absurd, frank where it is sordid, and serious where it counts</strong>.</p>
+      <p>Founded in 2026 and based in Brisbane, Queensland, the company works from script to screen &mdash; originating ideas in-house, attaching writers and directors, and partnering with broadcasters and streamers to bring them to audiences. Our slate favours closed, high-pressure worlds: the law, finance, medicine, politics &mdash; institutions with their own appetites, and the people caught inside them.</p>
+    </div>
+    <div class="about-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ab" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1a1f2e"/><stop offset="1" stop-color="#0b0d12"/>
+          </linearGradient>
+          <radialGradient id="lamp" cx="50%" cy="38%" r="44%">
+            <stop offset="0" stop-color="#c98f4a" stop-opacity=".42"/>
+            <stop offset="1" stop-color="#c98f4a" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="400" height="500" fill="url(#ab)"/>
+        <rect width="400" height="500" fill="url(#lamp)"/>
+        <!-- a lantern -->
+        <g transform="translate(200,200)">
+          <line x1="0" y1="-150" x2="0" y2="-78" stroke="#8a6638" stroke-width="2"/>
+          <path d="M-46 -78 L46 -78 L40 -70 L-40 -70 Z" fill="#c98f4a" opacity=".5"/>
+          <path d="M-40 -70 L40 -70 L52 96 L-52 96 Z" fill="none" stroke="#c98f4a" stroke-width="2"/>
+          <path d="M-40 -70 L40 -70 L52 96 L-52 96 Z" fill="#c98f4a" opacity=".12"/>
+          <line x1="-16" y1="-70" x2="-22" y2="96" stroke="#c98f4a" stroke-width="1" opacity=".6"/>
+          <line x1="16" y1="-70" x2="22" y2="96" stroke="#c98f4a" stroke-width="1" opacity=".6"/>
+          <line x1="-46" y1="13" x2="46" y2="13" stroke="#c98f4a" stroke-width="1" opacity=".6"/>
+          <circle cx="0" cy="13" r="20" fill="#e8e4dc" opacity=".85"/>
+          <circle cx="0" cy="13" r="34" fill="#c98f4a" opacity=".25"/>
+          <path d="M-52 96 L52 96 L44 108 L-44 108 Z" fill="#c98f4a" opacity=".5"/>
+        </g>
+        <text x="200" y="392" text-anchor="middle" fill="#8d8a82" font-family="Archivo,sans-serif" font-size="11" letter-spacing="5">SCRIPT TO SCREEN</text>
+        <line x1="150" y1="412" x2="250" y2="412" stroke="#c98f4a" stroke-width="1" opacity=".5"/>
+        <text x="200" y="446" text-anchor="middle" fill="#c98f4a" font-family="Fraunces,serif" font-size="22" font-style="italic">Lantern Court</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLATE ============ -->
+<section id="slate">
+  <div class="sec-head reveal">
+    <span class="eyebrow">The Slate</span>
+    <h2>One story, told <em>properly</em>.</h2>
+    <p class="lede" style="margin-top:1rem">Character-driven Australian drama across series, short film, and long-form documentary. Each project is built around a closed world and a single pressure line &mdash; the room, the case, the room he played in.</p>
+  </div>
+  <div class="slate-grid">
+
+    <!-- FLAGSHIP: The Associates -->
+    <article class="project reveal">
+      <div class="project-art" aria-hidden="true">
+        <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="p1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1a2238"/><stop offset="1" stop-color="#0b0d12"/></linearGradient></defs>
+          <rect width="300" height="300" fill="url(#p1)"/>
+          <g transform="translate(150,140)">
+            <circle r="56" fill="none" stroke="#c98f4a" stroke-width="1.6"/>
+            <path d="M0 -34 L0 34" stroke="#c98f4a" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M-26 -20 L26 -20" stroke="#c98f4a" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cy="-34" r="3.4" fill="#c98f4a"/>
+            <path d="M-26 -20 L-34 2 L-18 2 Z" fill="none" stroke="#e8e4dc" stroke-width="1.4"/>
+            <path d="M26 -20 L18 2 L34 2 Z" fill="none" stroke="#e8e4dc" stroke-width="1.4"/>
+            <path d="M-13 34 L13 34" stroke="#c98f4a" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <text x="150" y="238" text-anchor="middle" fill="#e8e4dc" font-family="Fraunces,serif" font-size="26" font-style="italic">The Associates</text>
+        </svg>
+      </div>
+      <div class="project-body">
+        <span class="tag flagship">Flagship &middot; In Development</span>
+        <h3>The Associates</h3>
+        <div class="meta">Legal Drama &middot; Dark Comedy &middot; 10 &times; 50 min</div>
+        <p>A cohort of ambitious law graduates claws its way through the brutal hierarchy of the profession &mdash; surviving humiliating clerkships, predatory partners and their own worst impulses &mdash; toward the most coveted appointment of all. Humour, scandal and genuine stakes, anchored to a single competitive throughline.</p>
+        <a class="project-link" href="the-associates.html">View full details &rarr;</a>
+      </div>
+    </article>
+
+    <!-- Onus Probandi Short Film -->
+    <article class="project reveal">
+      <div class="project-art" aria-hidden="true" style="position:relative;background:linear-gradient(135deg,#1a2238 0%,#0b0d12 100%);overflow:hidden">
+        <img id="opCarousel" src="assets/images/michael%20and%20ana.jpeg" alt="Onus Probandi scene" style="width:100%;height:100%;object-fit:cover;display:block" />
+        <button onclick="opPrev()" style="position:absolute;left:4px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);color:#e8e4dc;border:none;padding:.4rem .6rem;cursor:pointer;font-size:.9rem;border-radius:2px;z-index:10;transition:background .25s" onmouseover="this.style.background='rgba(0,0,0,.7)'" onmouseout="this.style.background='rgba(0,0,0,.5)'">❮</button>
+        <button onclick="opNext()" style="position:absolute;right:4px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);color:#e8e4dc;border:none;padding:.4rem .6rem;cursor:pointer;font-size:.9rem;border-radius:2px;z-index:10;transition:background .25s" onmouseover="this.style.background='rgba(0,0,0,.7)'" onmouseout="this.style.background='rgba(0,0,0,.5)'">❯</button>
+        <div style="position:absolute;bottom:6px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.6);color:#e8e4dc;padding:.3rem .6rem;border-radius:2px;font-size:.7rem;z-index:10">
+          <span id="opCounter">1</span>/8
+        </div>
+      </div>
+      <div class="project-body">
+        <span class="tag">Proof of Concept</span>
+        <h3>Onus Probandi</h3>
+        <div class="meta">Forensic Thriller &middot; Short Film &middot; 18 min</div>
+        <p>A tight Australian police-interview thriller. Detectives Daniel Bouric and Elise Watts interrogate Mike Wagner over a murder he committed — but the forensics don't match. The reveal: Mike has an identical twin, and they swapped places to create a perfect alibi. Completed June 2026.</p>
+        <a class="project-link" href="onus-probandi.html">Full project details &rarr;</a>
+      </div>
+
+      <script>
+        const opImages = [
+          "assets/images/michael%20and%20ana.jpeg",
+          "assets/images/z62_1184.jpeg",
+          "assets/images/z62_1209.jpeg",
+          "assets/images/z62_1212.jpeg",
+          "assets/images/3%20shot%20interrogation.jpg",
+          "assets/images/cops%20at%20gate.jpg",
+          "assets/images/elise%20single%20cu.jpg",
+          "assets/images/sc%205%202%20shot%20rev.jpg"
+        ];
+        let opIndex = 0;
+        function opUpdate() {
+          document.getElementById('opCarousel').src = opImages[opIndex];
+          document.getElementById('opCounter').textContent = opIndex + 1;
+        }
+        function opNext() {
+          opIndex = (opIndex + 1) % opImages.length;
+          opUpdate();
+        }
+        function opPrev() {
+          opIndex = (opIndex - 1 + opImages.length) % opImages.length;
+          opUpdate();
+        }
+      </script>
+    </article>
+
+    <!-- Yield Series -->
+    <article class="project reveal">
+      <div class="project-art" aria-hidden="true">
+        <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="p3" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1a3a2f"/><stop offset="1" stop-color="#0b0d12"/></linearGradient></defs>
+          <rect width="300" height="300" fill="url(#p3)"/>
+          <g transform="translate(150,140)">
+            <path d="M-45 -35 L45 -35 L45 35 L-45 35 Z" fill="none" stroke="#c98f4a" stroke-width="2.4"/>
+            <circle cx="-20" cy="-10" r="6" fill="#c98f4a"/>
+            <circle cx="20" cy="-10" r="6" fill="#c98f4a"/>
+            <path d="M-30 10 L30 10" stroke="#c98f4a" stroke-width="1.6"/>
+            <path d="M-15 25 L15 25" stroke="#c98f4a" stroke-width="1.2" opacity=".6"/>
+          </g>
+          <text x="150" y="238" text-anchor="middle" fill="#e8e4dc" font-family="Fraunces,serif" font-size="28">Yield</text>
+        </svg>
+      </div>
+      <div class="project-body">
+        <span class="tag">In Development</span>
+        <h3>Yield</h3>
+        <div class="meta">Forensic Drama &middot; Limited Series &middot; 6 &times; 55 min</div>
+        <p>A six-part limited drama based on the Forensic Science Queensland scandal. An innocent man sits fourteen years into a wrongful conviction for his identical twin's crime. When a junior scientist finds a buried footnote in the original DNA report, the case unravels. Tonal references: Mare of Easttown, The Wire, Unbelievable. Onus Probandi serves as proof of concept.</p>
+        <a class="project-link" href="yield.html">Full project details &rarr;</a>
+      </div>
+    </article>
+
+    <!-- Pop Goes the Neighbour — Two-part telemovie -->
+    <article class="project reveal">
+      <div class="project-art" aria-hidden="true">
+        <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="pPg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2a1a2e"/><stop offset="1" stop-color="#0b0d12"/></linearGradient>
+            <pattern id="pPgDots" width="12" height="12" patternUnits="userSpaceOnUse">
+              <circle cx="6" cy="6" r="2" fill="#c98f4a" opacity=".35"/></pattern>
+          </defs>
+          <rect width="300" height="300" fill="url(#pPg)"/>
+          <rect x="170" y="30" width="130" height="150" fill="url(#pPgDots)"/>
+          <g transform="translate(150,140)">
+            <rect x="-34" y="-62" width="68" height="112" fill="none" stroke="#c98f4a" stroke-width="2.2"/>
+            <rect x="-26" y="-54" width="52" height="96" fill="none" stroke="#e8e4dc" stroke-width="1" opacity=".5"/>
+            <circle cx="0" cy="-30" r="7" fill="none" stroke="#c98f4a" stroke-width="1.8"/>
+            <circle cx="0" cy="-30" r="2.6" fill="#c98f4a"/>
+            <circle cx="20" cy="2" r="3" fill="#e8e4dc"/>
+            <text x="0" y="28" text-anchor="middle" fill="#c98f4a" font-family="Archivo,sans-serif" font-size="11" letter-spacing="2">5B</text>
+          </g>
+          <text x="150" y="238" text-anchor="middle" fill="#e8e4dc" font-family="Fraunces,serif" font-size="22" font-style="italic">Pop Goes the Neighbour</text>
+        </svg>
+      </div>
+      <div class="project-body">
+        <span class="tag">In Development</span>
+        <h3>Pop Goes the Neighbour</h3>
+        <div class="meta">Black Comedy &middot; Two-Part Telemovie &middot; 2 &times; 60 min</div>
+        <p>A harbourside apartment block spends five years and a small fortune trying to remove one resident: an ex-lawyer turned pop artist who is certain they are coming for her. Part One is the building's case. Part Two replays the same five years from inside her flat. Funny until it isn't.</p>
+        <a class="project-link" href="pop-goes-the-neighbour.html">Full project details &rarr;</a>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- DOCUMENTARY SUBSECTION -->
+  <div class="slate-docu">
+    <h3 class="slate-subhead reveal">Documentary</h3>
+    <div class="slate-grid">
+
+      <!-- Blue Hermit — Long-form music documentary -->
+      <article class="project reveal">
+        <div class="project-art" aria-hidden="true">
+          <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="pBh" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#1a1f2e"/><stop offset="1" stop-color="#0b0d12"/></linearGradient></defs>
+            <rect width="300" height="300" fill="url(#pBh)"/>
+            <g transform="translate(150,140)">
+              <!-- keyboard body (case) -->
+              <rect x="-78" y="-22" width="156" height="48" fill="none" stroke="#c98f4a" stroke-width="1.6"/>
+              <line x1="-78" y1="22" x2="78" y2="22" stroke="#c98f4a" stroke-width="2.4"/>
+              <!-- 14 white keys (2 octaves: C D E F G A B C D E F G A B) -->
+              <line x1="-67" y1="-22" x2="-67" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="-56" y1="-22" x2="-56" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="-44" y1="-22" x2="-44" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="-33" y1="-22" x2="-33" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="-22" y1="-22" x2="-22" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="-11" y1="-22" x2="-11" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="0" y1="-22" x2="0" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="11" y1="-22" x2="11" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="22" y1="-22" x2="22" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="33" y1="-22" x2="33" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="44" y1="-22" x2="44" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="56" y1="-22" x2="56" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <line x1="67" y1="-22" x2="67" y2="22" stroke="#c98f4a" stroke-width="1" opacity="0.7"/>
+              <!-- black keys (C# D# F# G# A# then C# D# F# G# A#) -->
+              <rect x="-64" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="-52" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="-30" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="-19" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="-8" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="14" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="25" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="47" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="58" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <rect x="69" y="-22" width="6" height="16" fill="#0b0d12"/>
+              <!-- the highlighted note: G# in the second octave (one of the more 'jazz' tensions) -->
+              <rect x="25" y="-22" width="6" height="16" fill="#c98f4a"/>
+              <!-- subtle soundwave / single ember dot above the keyboard -->
+              <circle cx="31" cy="-32" r="2.4" fill="#c98f4a"/>
+            </g>
+            <text x="150" y="238" text-anchor="middle" fill="#e8e4dc" font-family="Fraunces,serif" font-size="26" font-style="italic">Blue Hermit</text>
+          </svg>
+        </div>
+        <div class="project-body">
+          <span class="tag">In Production</span>
+          <h3>Blue Hermit</h3>
+          <div class="meta">Music Documentary &middot; Long-form &middot; 2027</div>
+          <p>A long-form music documentary on the life and work of Brisbane jazz musician Dr Jeff Usher. Filmed over twenty years across super 16mm and HD, the project is in production now for a late 2027 release timed to Jeff&rsquo;s 70th birthday celebrations.</p>
+          <a class="project-link" href="previous-works.html">See the card on Previous Works &rarr;</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ CAPABILITIES ============ -->
+<section id="capabilities">
+  <div class="sec-head reveal">
+    <span class="eyebrow">What We Do</span>
+    <h2>From a blank page to a <em>green light</em>.</h2>
+  </div>
+  <div class="cap-grid">
+    <div class="cap reveal">
+      <svg class="ic" viewBox="0 0 32 32" fill="none" stroke="#c98f4a" stroke-width="1.6">
+        <path d="M7 4 H21 L25 8 V28 H7 Z"/><path d="M21 4 V8 H25"/>
+        <line x1="11" y1="14" x2="21" y2="14"/><line x1="11" y1="19" x2="21" y2="19"/>
+        <line x1="11" y1="24" x2="17" y2="24"/>
+      </svg>
+      <h3>Development</h3>
+      <p>Originating ideas in-house and with writers we believe in &mdash; from logline to series bible to a deck that gets meetings.</p>
+    </div>
+    <div class="cap reveal">
+      <svg class="ic" viewBox="0 0 32 32" fill="none" stroke="#c98f4a" stroke-width="1.6">
+        <rect x="4" y="9" width="18" height="14" rx="1"/><path d="M22 13 L28 9 V23 L22 19"/>
+        <circle cx="11" cy="16" r="2.4"/>
+      </svg>
+      <h3>Production</h3>
+      <p>Hands-on physical production &mdash; scheduling, budgeting, crewing and post &mdash; with a producer&rsquo;s eye on every frame and every dollar.</p>
+    </div>
+    <div class="cap reveal">
+      <svg class="ic" viewBox="0 0 32 32" fill="none" stroke="#c98f4a" stroke-width="1.6">
+        <circle cx="16" cy="16" r="12"/><path d="M16 4 a12 12 0 0 1 0 24"/>
+        <line x1="4" y1="16" x2="28" y2="16"/><path d="M16 4 Q9 16 16 28 Q23 16 16 4"/>
+      </svg>
+      <h3>Partnership</h3>
+      <p>Packaging projects for broadcasters, streamers and co-producers &mdash; and shepherding them through to delivery and audience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="quote-band">
+  <p class="reveal">&ldquo;We don&rsquo;t chase the unmissable premise. We chase the unmissable&nbsp;<em>character</em> &mdash; and let the premise come find&nbsp;them.&rdquo;</p>
+  <div class="by reveal">&mdash; Lantern Court, founding note</div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section id="team">
+  <div class="sec-head reveal">
+    <span class="eyebrow">The Team</span>
+    <h2>Who&rsquo;s in the <em>room</em>.</h2>
+  </div>
+  <div class="founder reveal">
+    <div class="founder-photo">
+      <img src="assets/images/aa.jpg" alt="Adrian Alback — Founder, Lantern Court" style="width:100%;height:100%;object-fit:cover;display:block;" />
+    </div>
+    <div class="founder-body">
+      <div class="pos">Founder &middot; Producer</div>
+      <h3>Adrian Alback</h3>
+      <p>Adrian founded Lantern Court to make character-driven drama with cinematic ambition. A Queensland-based filmmaker with over two decades of experience in digital production across film, broadcast and digital platforms, he has built a wide portfolio of short- and long-form work &mdash; from commercial productions to independent short films.</p>
+      <p>His craft spans editing, cinematography, post-production workflows and production management, with a particular strength in low-budget, high-impact filmmaking: delivering polished, professional results within tight budgets and schedules. As Founder and Producer, Adrian sets the company&rsquo;s slate and standard, leads development across every project, and keeps Lantern Court pointed at character first &mdash; while championing local talent and crews.</p>
+      <p style="font-size:.82rem;line-height:1.8;letter-spacing:.04em;color:var(--bone)">Member, Screen Producers Australia (SPA)<br/>Member, Australian Academy of Cinema and Television Arts (AACTA)</p>
+      <p><a href="https://www.imdb.com/name/nm5156729/" target="_blank" rel="noopener" style="color:var(--ember);text-decoration:none;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600">View IMDb Profile &rarr;</a></p>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="reveal" style="max-width:560px;margin:0 auto 3rem">
+    <span class="eyebrow">Stay Updated</span>
+    <h3 style="font-size:1.8rem;color:var(--bone);margin:.6rem 0 1rem;font-family:'Fraunces',serif">Join our mailing list.</h3>
+    <p style="margin-bottom:1.4rem;color:var(--bone-dim)">Be the first to know about new releases, production updates, and industry news from Lantern Court.</p>
+    <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="display:flex;gap:.8rem;flex-wrap:wrap">
+      <input type="hidden" name="form-name" value="newsletter" />
+      <p style="display:none"><label>Leave this field empty: <input name="bot-field" /></label></p>
+      <input type="email" name="email" placeholder="your@email.com" required style="flex:1;min-width:200px;padding:.6rem .9rem;background:var(--panel);border:1px solid var(--line);border-radius:2px;color:var(--bone);font-family:inherit;font-size:.9rem" />
+      <button type="submit" style="padding:.6rem 1.2rem;background:var(--ember);color:var(--ink);border:none;border-radius:2px;font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .25s">Subscribe</button>
+    </form>
+  </div>
+
+  <div class="contact-wrap" style="margin-top:3rem;padding-top:3rem;border-top:1px solid var(--line)">
+    <div class="reveal" style="max-width:560px;margin:0 auto">
+      <span class="eyebrow">Get in Touch</span>
+      <h2 style="font-size:clamp(1.3rem,2.6vw,1.6rem);line-height:1.4;margin:.7rem 0 1.4rem;font-family:'Fraunces',serif;color:var(--bone);font-weight:600">We do not accept unsolicited scripts, synopsis or program proposals. Please direct your legal attorney to do this on your behalf.</h2>
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <input type="hidden" name="form-name" value="contact" />
+        <p style="display:none">
+          <label>Leave this field empty if you&rsquo;re human: <input name="bot-field" /></label>
+        </p>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="cemail">Email</label>
+          <input type="email" id="cemail" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="field">
+          <label for="msg">Message</label>
+          <textarea id="msg" name="message" placeholder="Tell us briefly what you have in mind." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-solid">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-wrap">
+    <a class="brand" href="#top" aria-label="Lantern Court">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 3 L33 11 L33 29 L20 37 L7 29 L7 11 Z" stroke="#c98f4a" stroke-width="1.6"/>
+        <path d="M20 12 L26 16 L26 24 L20 28 L14 24 L14 16 Z" stroke="#e8e4dc" stroke-width="1.1" opacity=".6"/>
+        <circle cx="20" cy="20" r="3.4" fill="#c98f4a"/>
+      </svg>
+      <span class="name">Lantern <b>Court</b></span>
+    </a>
+        <ul class="foot-links">
+      <li><a href="studio.html">Studio</a></li>
+      <li><a href="index.html#slate">Slate</a></li>
+      <li><a href="previous-works.html">Previous Works</a></li>
+      <li><a href="investors.html">Investors</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+  <div class="foot-legal">
+    &copy; MMXXVI Lantern Court &middot; Television &amp; Film Production &middot; Brisbane, Queensland, Australia &middot; All rights reserved.
+  </div>
+</footer>
+
+<script>
+  // nav state
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40));
+
+  // close mobile menu on link click
+  document.querySelectorAll('#navlinks a').forEach(a=>
+    a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+
+  // scroll reveal
+  const io=new IntersectionObserver((entries)=>{
+    entries.forEach((e)=>{
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+    });
+  },{threshold:.13});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

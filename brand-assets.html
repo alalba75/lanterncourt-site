@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Brand Assets &mdash; Lantern Court Films</title>
+<meta name="description" content="High-resolution logos, marks and brand assets for Lantern Court Films, an independent Australian drama production company based in Brisbane." />
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#0b0d12; --ink-2:#10131c;
+    --ember:#c98f4a; --ember-dim:#8a6638;
+    --bone:#e8e4dc; --bone-dim:#8d8a82;
+    --line:rgba(201,143,74,.2);
+    --line-soft:rgba(232,228,220,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ink);color:var(--bone);
+       font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased;
+       background-image:radial-gradient(ellipse at 50% 0%,rgba(201,143,74,.06),transparent 60%);}
+  ::selection{background:var(--ember);color:var(--ink)}
+  a{color:inherit}
+  h1,h2,h3,.display{font-family:'Fraunces',serif;font-weight:500}
+  .eyebrow{font-family:'Archivo',sans-serif;font-size:.7rem;font-weight:600;
+    letter-spacing:.34em;text-transform:uppercase;color:var(--ember);display:block}
+  .container{max-width:1100px;margin:0 auto;padding:0 1.6rem}
+
+  /* Header */
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:1.4rem 1.6rem;
+       border-bottom:1px solid var(--line-soft);position:sticky;top:0;background:var(--ink);z-index:10}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .brand svg{height:32px;width:auto;display:block}
+  .brand .name{font-family:'Fraunces',serif;font-size:1.2rem;letter-spacing:.04em;color:var(--bone)}
+  .brand .name b{color:var(--ember);font-weight:500}
+  .back{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--bone-dim);text-decoration:none}
+  .back:hover{color:var(--ember)}
+
+  /* Head */
+  .page-head{padding:5rem 0 3rem;text-align:center}
+  .page-head h1{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;margin:.6rem 0 1rem;font-weight:500}
+  .page-head h1 em{font-style:italic;color:var(--ember)}
+  .page-head p{color:var(--bone-dim);max-width:560px;margin:0 auto;line-height:1.7}
+
+  /* Asset grid */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;margin:3rem 0}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--ink-2)}
+  .card .preview{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;padding:2rem}
+  .card .preview.dark{background:#0b0d12}
+  .card .preview.light{background:#e8e4dc}
+  .card .preview.bone{background:#f0ece4}
+  .card .preview svg, .card .preview img{max-width:85%;max-height:100%;height:auto}
+  .card .meta{padding:1.2rem 1.4rem;border-top:1px solid var(--line-soft);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+  .card h3{font-size:1.1rem;margin:0;font-family:'Fraunces',serif;font-weight:500}
+  .card .sub{color:var(--bone-dim);font-size:.78rem;letter-spacing:.04em;margin-top:.2rem}
+  .card .actions{display:flex;gap:.6rem}
+  .card .actions a{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+                   text-decoration:none;padding:.55rem 1rem;border:1px solid var(--ember-dim);
+                   color:var(--ember);border-radius:2px;transition:all .2s}
+  .card .actions a:hover{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .card .actions a.solid{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+  .card .actions a.solid:hover{background:var(--bone);border-color:var(--bone)}
+
+  /* Full-width assets */
+  .full{grid-column:1/-1}
+  .full .preview{aspect-ratio:1200/630}
+
+  /* Usage section */
+  section.usage{margin:5rem 0}
+  section.usage h2{font-size:1.8rem;margin-bottom:1.4rem}
+  section.usage .row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.6rem}
+  @media(max-width:720px){section.usage .row{grid-template-columns:1fr}}
+  .swatch{border:1px solid var(--line);border-radius:4px;padding:1.4rem;background:var(--ink-2)}
+  .swatch .chip{height:60px;border-radius:3px;margin-bottom:.9rem;border:1px solid var(--line-soft)}
+  .swatch .name{font-family:'Fraunces',serif;font-size:1rem;color:var(--bone)}
+  .swatch .hex{font-family:'Archivo',monospace;font-size:.78rem;color:var(--bone-dim);letter-spacing:.04em;margin-top:.2rem}
+  .do, .dont{border:1px solid var(--line);border-radius:4px;padding:1.4rem;background:var(--ink-2)}
+  .do .label, .dont .label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:.6rem}
+  .do .label{color:#7a9e6f}
+  .dont .label{color:#b46a5e}
+  .do p, .dont p{color:var(--bone-dim);font-size:.9rem;line-height:1.6;margin:0}
+
+  footer{padding:3rem 0 4rem;border-top:1px solid var(--line-soft);margin-top:4rem;text-align:center}
+  footer p{color:var(--bone-dim);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index.html" aria-label="Lantern Court home">
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 3 L33 11 L33 29 L20 37 L7 29 L7 11 Z" stroke="#c98f4a" stroke-width="1.6"/>
+      <path d="M20 12 L26 16 L26 24 L20 28 L14 24 L14 16 Z" stroke="#e8e4dc" stroke-width="1.1" opacity=".6" fill="none"/>
+      <circle cx="20" cy="20" r="3.4" fill="#c98f4a"/>
+    </svg>
+    <span class="name">Lantern <b>Court</b></span>
+  </a>
+  <a class="back" href="press-kit.html">&larr; Press Kit</a>
+</nav>
+
+<header class="page-head container">
+  <span class="eyebrow">Brand Assets</span>
+  <h1>Logos, marks &amp; <em>brand guidelines</em></h1>
+  <p>High-resolution assets for journalists, broadcasters, festival programmers and partners. SVG files are resolution-independent; PNG exports below for compatibility.</p>
+</header>
+
+<main class="container">
+
+  <!-- LOCKUP DARK -->
+  <div class="grid">
+    <div class="card full">
+      <div class="preview dark">
+        <img src="assets/brand/lanterncourt-lockup-dark.svg" alt="Lantern Court Films primary lockup on dark background" />
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Primary Lockup &mdash; Dark</h3>
+          <div class="sub">SVG &middot; 1200&times;320 viewBox &middot; for use on ink, dark, or photographic backgrounds</div>
+        </div>
+        <div class="actions">
+          <a href="assets/brand/lanterncourt-lockup-dark.svg" download>Download SVG</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOCKUP LIGHT -->
+    <div class="card">
+      <div class="preview light">
+        <img src="assets/brand/lanterncourt-lockup-light.svg" alt="Lantern Court Films lockup on light background" />
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Lockup &mdash; Light</h3>
+          <div class="sub">SVG &middot; for stationery, contracts, light press</div>
+        </div>
+        <div class="actions">
+          <a href="assets/brand/lanterncourt-lockup-light.svg" download>Download SVG</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MARK -->
+    <div class="card">
+      <div class="preview bone">
+        <img src="assets/brand/lanterncourt-mark.svg" alt="Lantern Court hex lantern mark" style="max-height:80%" />
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Mark Only</h3>
+          <div class="sub">SVG &middot; 1024&times;1024 &middot; hex lantern with flame</div>
+        </div>
+        <div class="actions">
+          <a href="assets/brand/lanterncourt-mark.svg" download>Download SVG</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MONOGRAM -->
+    <div class="card">
+      <div class="preview dark">
+        <img src="assets/brand/lanterncourt-monogram.svg" alt="Lantern Court LC monogram in hex frame" style="max-height:70%" />
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Monogram &mdash; LC</h3>
+          <div class="sub">SVG &middot; 1024&times;1024 &middot; app icons, social profiles, favicons</div>
+        </div>
+        <div class="actions">
+          <a href="assets/brand/lanterncourt-monogram.svg" download>Download SVG</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- OG IMAGE -->
+    <div class="card full">
+      <div class="preview dark">
+        <img src="og-image.svg" alt="Lantern Court Films Open Graph social share image" />
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Open Graph / Social Share</h3>
+          <div class="sub">SVG &middot; 1200&times;630 &middot; Facebook, Twitter, LinkedIn, Slack, iMessage previews</div>
+        </div>
+        <div class="actions">
+          <a href="og-image.svg" download>Download SVG</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAVICON -->
+    <div class="card">
+      <div class="preview bone">
+        <img src="assets/brand/favicon.svg" alt="Lantern Court favicon" style="max-height:50%;width:auto" />
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Favicon</h3>
+          <div class="sub">SVG &middot; 32&times;32 viewBox &middot; browser tab, bookmarks</div>
+        </div>
+        <div class="actions">
+          <a href="assets/brand/favicon.svg" download>Download SVG</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BRAND USAGE -->
+  <section class="usage">
+    <span class="eyebrow">Brand Guidelines</span>
+    <h2>Colours, type, and rules of use</h2>
+
+    <h3 style="font-family:'Fraunces',serif;font-weight:500;margin-top:2rem;font-size:1.2rem">Colour Palette</h3>
+    <div class="row">
+      <div class="swatch">
+        <div class="chip" style="background:#0b0d12"></div>
+        <div class="name">Ink</div>
+        <div class="hex">#0b0d12 &middot; primary background, body type on light</div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#c98f4a"></div>
+        <div class="name">Ember</div>
+        <div class="hex">#c98f4a &middot; primary accent, frame stroke, "Court" wordmark</div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#e8e4dc"></div>
+        <div class="name">Bone</div>
+        <div class="hex">#e8e4dc &middot; body type, inner mark stroke</div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#8a6638"></div>
+        <div class="name">Ember Dim</div>
+        <div class="hex">#8a6638 &middot; secondary eyebrow type, light variant stroke</div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#8d8a82"></div>
+        <div class="name">Bone Dim</div>
+        <div class="hex">#8d8a82 &middot; muted body type, captions</div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#10131c;border:1px solid rgba(201,143,74,.2)"></div>
+        <div class="name">Ink 2</div>
+        <div class="hex">#10131c &middot; card backgrounds, raised surfaces</div>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Fraunces',serif;font-weight:500;margin-top:2.4rem;font-size:1.2rem">Typography</h3>
+    <p style="color:var(--bone-dim);line-height:1.7;max-width:680px">
+      <strong style="color:var(--bone)">Fraunces</strong> (serif, weight 500) for all display type: headlines, wordmark, episode titles.
+      <strong style="color:var(--bone)">Archivo</strong> (sans, weight 600) for eyebrows, captions, navigation, body.
+      Both via Google Fonts; pair them at the ratios used on lanterncourt.au.
+    </p>
+
+    <h3 style="font-family:'Fraunces',serif;font-weight:500;margin-top:2.4rem;font-size:1.2rem">Do &amp; Don't</h3>
+    <div class="row">
+      <div class="do">
+        <div class="label">Do</div>
+        <p>Maintain the mark's clear space of at least one hex-radius on all sides. Use the dark lockup on backgrounds darker than #2a2a2a; use the light lockup on backgrounds lighter than #d0d0d0.</p>
+      </div>
+      <div class="dont">
+        <div class="label">Don't</div>
+        <p>Don't recolour the frame stroke outside the ember / ink palette. Don't separate the hex from the flame. Don't set the wordmark in any typeface other than Fraunces 500.</p>
+      </div>
+      <div class="do">
+        <div class="label">Do</div>
+        <p>Use the monogram for app icons, social profile pictures, and any space smaller than 64px where the full wordmark won't read.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Lantern Court Films &middot; Brand Assets &middot; MMXXVI</p>
+</footer>
+
+</body>
+</html>

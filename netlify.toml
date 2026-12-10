@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "https://webstreamedia.com.au/*"
+  to = "https://lanterncourt.au/:splat"
+  status = 301
+  force = true
