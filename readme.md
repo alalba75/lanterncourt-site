@@ -18,7 +18,6 @@ Google Fonts loads externally.
 | File | Purpose |
 |---|---|
 | `index.html` | Homepage — hero, slate, capabilities, contact form. |
-| `the-associates.html` | Flagship project — *The Associates*. |
 | `onus-probandi.html` | Lead short film — *Onus Probandi* (2026), with images. |
 | `portfolio.html` | Full slate overview. |
 | `previous-works.html` | Archive of prior productions (incl. *Cliff's Edge*, 2023). |
@@ -26,7 +25,6 @@ Google Fonts loads externally.
 | `press-kit.html` | Logos, biographies, key art, contact for press. |
 | `investors.html` | Investor materials. |
 | `yield.html` | Supplementary page. |
-| `the-associates.html` | Flagship project deep page. |
 | `thanks.html` | Form submission confirmation (target of Netlify Forms). |
 | `404.html` | Custom not-found page. |
 | `assets/images/` | Photography and key art for *Onus Probandi* and archive. |
@@ -79,7 +77,7 @@ code, no server functions.
   and `lanterncourt` and replace both.
 - To add a project to the slate: duplicate an existing project block in
   `index.html` (or create a dedicated page following the structure of
-  `the-associates.html` / `onus-probandi.html`).
+  `onus-probandi.html`).
 - Team entries use generic roles — replace with real names when ready.
 - All page content (slate copy, capabilities, biographies) is plain HTML —
   edit directly.

@@ -6,3 +6,9 @@
   to = "https://lanterncourt.au/:splat"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/the-associates*"
+  to = "/#slate"
+  status = 301
+  force = true
