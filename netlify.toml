@@ -12,3 +12,9 @@
   to = "/#slate"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/pop-goes-the-neighbour*"
+  to = "/#slate"
+  status = 302
+  force = true
