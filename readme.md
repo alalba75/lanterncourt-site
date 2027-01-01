@@ -10,7 +10,7 @@ Google Fonts loads externally.
 - Static HTML, hand-written CSS and JS, all inline per page.
 - Inline SVG for logo, lantern motif, project artwork, and team placeholders.
 - Google Fonts (preconnected) for typography.
-- Netlify Forms for contact and newsletter submissions (no backend).
+- Netlify Forms for contact submissions (no backend).
 - Zero build step. Edit HTML, deploy, done.
 
 ## Files
@@ -55,8 +55,8 @@ This site ID is also recorded in `TOOLS.md` under the project map.
 
 ## Forms
 
-Contact and newsletter forms are wired to **Netlify Forms**. Both use
-`data-netlify="true"`, the honeypot field, and post to `/thanks.html`.
+The contact form is wired to **Netlify Forms**. It uses
+`data-netlify="true"`, the honeypot field, and posts to `/thanks.html`.
 Submissions appear in the Netlify dashboard under **Forms**. No backend
 code, no server functions.
 
