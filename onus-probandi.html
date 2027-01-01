@@ -113,6 +113,13 @@
     50%{transform:scaleY(1);transform-origin:top;opacity:1}
     100%{transform:scaleY(1);transform-origin:bottom;opacity:0}}
 
+  /* WATCH */
+  .watch{max-width:1100px;margin:0 auto;padding:6.5rem clamp(1.4rem,6vw,5rem) 0}
+  .watch h1{font-size:clamp(2.2rem,4vw,3.2rem);line-height:1;color:var(--bone)}
+  .watch h1 em{font-style:italic;color:var(--ember)}
+  .watch-sub{line-height:1.7;color:var(--bone-dim);margin:.8rem 0 1.2rem}
+  .watch-player{max-width:min(100%,calc((100vh - 16rem) * 16 / 9));margin-bottom:1rem}
+
   /* MAIN */
   main{max-width:1100px;margin:0 auto;padding:6rem clamp(1.4rem,6vw,5rem)}
   .divider{width:100%;height:1px;
@@ -221,6 +228,18 @@
   "inLanguage": "en-AU"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Onus Probandi (2026) - Crime Thriller Short Film",
+  "description": "Australian forensic crime thriller short film directed by Adrian Alback. Two detectives interrogate a murder suspect whose DNA does not match.",
+  "thumbnailUrl": "https://embed-ssl.wistia.com/deliveries/92f8bc6a41f006bc1870bbf887f1d5dbbd584a5e.jpg?image_crop_resized=1280x720",
+  "uploadDate": "2026-12-10T08:17:12+00:00",
+  "duration": "PT18M12S",
+  "embedUrl": "https://fast.wistia.net/embed/iframe/fvtuvq1jtx"
+}
+</script>
 </head>
 <body>
 
@@ -245,25 +264,19 @@
   <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
 </nav>
 
-<!-- HERO -->
-<section class="hero">
-  <img class="hero-img" src="assets/images/michael%20and%20ana.jpeg" alt="Detectives Daniel Bouric and Elise Watts, Onus Probandi" />
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="hero-pills">
-      <span class="pill filled">Proof of Concept</span>
-      <span class="pill">Short Film</span>
-      <span class="pill">Crime Thriller</span>
-      <span class="pill">Completed 2026</span>
-    </div>
-    <h1>Onus <em>Probandi</em></h1>
-    <p class="hero-sub">An Australian forensic crime thriller short film, directed by Adrian Alback, and the proof of concept for <em>Yield</em>, Lantern Court's six-part Queensland limited drama series. When the DNA evidence fails, who bears the burden of proof?</p>
-    <div class="hero-actions">
-      <a href="#synopsis" class="btn btn-solid">Read the Synopsis</a>
-      <a href="yield.html" class="btn btn-ghost">See Yield Series &rarr;</a>
-    </div>
+<!-- WATCH -->
+<section class="watch" id="watch">
+  <h1>Onus <em>Probandi</em></h1>
+  <p class="watch-sub">Australian crime thriller short film (2026), 18 minutes. Directed by Adrian Alback.</p>
+  <script src="https://fast.wistia.com/player.js" async></script>
+  <script src="https://fast.wistia.com/embed/fvtuvq1jtx.js" async type="module"></script>
+  <style>wistia-player[media-id='fvtuvq1jtx']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/fvtuvq1jtx/swatch'); display: block; filter: blur(5px); padding-top:56.25%; }</style>
+  <div class="watch-player"><wistia-player media-id="fvtuvq1jtx" aspect="1.7777777777777777"></wistia-player></div>
+  <p class="watch-sub">The proof of concept for <em>Yield</em>, Lantern Court's six-part Queensland limited drama series. When the DNA evidence fails, who bears the burden of proof?</p>
+  <div class="hero-actions">
+    <a href="#synopsis" class="btn btn-solid">Read the Synopsis</a>
+    <a href="yield.html" class="btn btn-ghost">See Yield Series &rarr;</a>
   </div>
-  <div class="scroll-cue" aria-hidden="true">Overview<span></span></div>
 </section>
 
 <!-- MAIN -->
@@ -296,20 +309,6 @@
         <p>The short establishes the visual language, tonal register, and character archetypes that will carry into <strong>Yield</strong>, a six-part limited series expanding this world across a fourteen-year wrongful conviction narrative.</p>
         <p>Tonal references: <strong>Mindhunter, True Detective, Unbelievable</strong>.</p>
       </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- WATCH THE FILM — WISTIA EMBED -->
-  <section class="block">
-    <p class="sec-label reveal">Watch</p>
-    <h2 class="sec-title reveal">Onus <em>Probandi</em></h2>
-    <div class="reveal" style="margin-top:1rem">
-      <script src="https://fast.wistia.com/player.js" async></script>
-      <script src="https://fast.wistia.com/embed/fvtuvq1jtx.js" async type="module"></script>
-      <style>wistia-player[media-id='fvtuvq1jtx']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/fvtuvq1jtx/swatch'); display: block; filter: blur(5px); padding-top:56.25%; }</style>
-      <wistia-player media-id="fvtuvq1jtx" aspect="1.7777777777777777"></wistia-player>
     </div>
   </section>
 
